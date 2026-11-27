@@ -1,0 +1,110 @@
+CubeMaster/pkg/service/sandbox/util.go
+  s_74eec44bd651c1::t_2ae690a05836cc 288
+CubeMaster/pkg/service/httpservice/cube/cubeboxutil.go
+  s_74eec44bd651c1::t_c9ecf08eccf332 432
+  s_74eec44bd651c1::t_eace017b0bb6ee 61
+CubeAPI/src/models/mod.rs
+  s_74eec44bd651c1::t_9e834102995b46 478-492
+CubeMaster/pkg/templatecenter/store.go
+  s_74eec44bd651c1::t_9e4f1602fec8cb 912-1043
+CubeMaster/pkg/base/constants/instance_type.go
+  s_74eec44bd651c1::t_35e27a57ebb728 1-46
+CubeMaster/pkg/task/handlers.go
+  s_74eec44bd651c1::t_7571aef6717883 294
+  s_74eec44bd651c1::t_bc36630c8a6da3 277
+CubeMaster/pkg/service/sandbox/sandbox_resume_pause.go
+  s_74eec44bd651c1::t_31fdf737a12246 508
+  s_74eec44bd651c1::t_968ad9e5f19718 100
+CubeMaster/pkg/service/sandbox/sandbox_run.go
+  s_74eec44bd651c1::t_2a0623325d823e 731
+CubeMaster/pkg/service/sandbox/sandbox_update.go
+  s_74eec44bd651c1::t_975f98a474eceb 297
+CubeMaster/pkg/templatecenter/distribution.go
+  s_74eec44bd651c1::t_e9d00b43ae241c 319
+  s_74eec44bd651c1::t_614c76a885085d 85-87
+CubeAPI/src/cubemaster/mod.rs
+  s_74eec44bd651c1::t_f62b38a035db64 779-785,1181,1213,1810
+  s_74eec44bd651c1::t_72ab3a67f21c41 1180
+  s_74eec44bd651c1::t_ccf20f1f290268 1182-1183
+  s_74eec44bd651c1::t_21710d2569259f 1214-1216
+  s_74eec44bd651c1::t_3e71503eeb863a 1808-1809
+  s_74eec44bd651c1::t_3a047da8dd93ee 38-39,117-120,129,1641-1644,1646-1651,1688,1726-1729,1753-1755,1780-1782,2626-2711,2999,3049,3078,3224,3279
+CubeAPI/src/services/sandboxes.rs
+  s_74eec44bd651c1::t_1b2b80d6a050a7 5058
+  s_74eec44bd651c1::t_6aec40c7a71e45 533
+  s_74eec44bd651c1::t_d7c29ed1b3d740 587,954,1011,4742-4752
+  s_74eec44bd651c1::t_19080e0effb8d2 2356
+  s_74eec44bd651c1::t_4eb016c332a6db 4713-4741,4753-4761,4915
+  s_74eec44bd651c1::t_cac3564d13920f 416
+  s_74eec44bd651c1::t_5a88f86ef2ec48 4845
+  s_74eec44bd651c1::t_3069392b555c24 5148,5229,5302
+  s_74eec44bd651c1::t_6a601870f54e03 4671
+  s_74eec44bd651c1::t_88d9c24da69390 434-440
+  s_74eec44bd651c1::t_4f703c6aa568eb 86,101,195,990,1034,1051,1087,4901
+CubeMaster/pkg/templatecenter/component_pins_test.go
+  s_74eec44bd651c1::t_172755df5a74d7 1-50
+CubeMaster/pkg/templatecenter/redo.go
+  s_74eec44bd651c1::t_35dfdd8ccb1074 576,579-580,590-600
+  s_74eec44bd651c1::t_d6bbb3213d2db0 601-603
+CubeMaster/pkg/base/constants/instance_type_test.go
+  s_74eec44bd651c1::t_65776fd6cf260b 1-45
+CubeMaster/pkg/templatecenter/image_job_runner.go
+  s_74eec44bd651c1::t_24518ca0f8f9ea 198-208
+CubeMaster/pkg/service/sandbox/sandbox_remove.go
+  s_74eec44bd651c1::t_bafe30ee450a5a 70
+  s_74eec44bd651c1::t_f0c999253aff5f 58,122-124,128-140,256,258-259,262-263,266-267
+  s_74eec44bd651c1::t_8440290d3cd165 55-57
+  s_74eec44bd651c1::t_b9306b0d97e908 59-61
+  s_74eec44bd651c1::t_c875a5501e8ac2 257
+  s_74eec44bd651c1::t_23eca7d9575d2e 260-261
+  s_74eec44bd651c1::t_2ab9afa828f898 264-265
+  s_74eec44bd651c1::t_ae6212f4c328ca 268-270
+  s_74eec44bd651c1::t_2f3bfea7941888 54,78,271-285,288-289
+CubeMaster/pkg/service/sandbox/util_test.go
+  s_74eec44bd651c1::t_2b028c601f2957 397-402,404-431
+  s_74eec44bd651c1::t_f152fe00e9dba9 403
+docs/guide/nested-kvm.md
+  s_74eec44bd651c1::t_462ae57bc309a7 106-112
+docs/zh/guide/nested-kvm.md
+  s_74eec44bd651c1::t_2eac72fd8c7921 74-75
+CubeMaster/pkg/service/sandbox/envd_sidecar.go
+  s_74eec44bd651c1::t_f7f72bafa5fefa 25
+CubeAPI/src/config/mod.rs
+  s_74eec44bd651c1::t_1160591311fa44 47-52
+CubeAPI/src/main.rs
+  s_74eec44bd651c1::t_693ea3710e81e6 113-114,117-119
+CubeMaster/pkg/localcache/export.go
+  s_74eec44bd651c1::t_1cc12b857cdfff 13,344-348,350-354
+CubeMaster/pkg/localcache/export_range_test.go
+  s_74eec44bd651c1::t_c05d05db001908 1-51
+CubeMaster/pkg/service/httpservice/cube/component_version_inject_test.go
+  s_74eec44bd651c1::t_8e449075ebe764 32-54
+CubeMaster/pkg/service/httpservice/cube/list.go
+  s_74eec44bd651c1::t_ad576ddb7a5a47 75-78
+CubeMaster/pkg/service/sandbox/sandbox_list.go
+  s_74eec44bd651c1::t_c013608bde56ed 60-65,73
+CubeMaster/pkg/service/sandbox/sandbox_remove_test.go
+  s_74eec44bd651c1::t_f13bc9f0f3e5b7 116,118,123,130,133-150
+CubeMaster/pkg/service/sandbox/types/types.go
+  s_74eec44bd651c1::t_b42e6188764159 602-606
+openapi.yml
+  s_74eec44bd651c1::t_ef31dd68a5d751 1766-1771,2230-2234,2255-2259,2262-2266,2275-2281,2423-2434,2903-2907,2936-2940,2950-2954,2963-2969,3214,3218-3219,3223,3257-3261
+web/src/api/generated/schema.ts
+  s_74eec44bd651c1::t_cc10d42bd37180 617-621,947-956,1309-1324,1371-1372,1386-1387
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "c4d667544c2fd121a0b13583aaecd4e599f9ac53",
+  "prompts": {},
+  "sessions": {
+    "s_74eec44bd651c1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b5016d14-7c65-486d-a992-d05e794ba876",
+        "model": "deepseek-v4.1-flash-1017"
+      },
+      "human_author": "wangshuai <ws13021151806@163.com>"
+    }
+  }
+}
