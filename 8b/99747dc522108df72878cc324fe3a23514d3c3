@@ -1,0 +1,47 @@
+CubeAPI/src/config/mod.rs
+  s_74eec44bd651c1::t_1160591311fa44 47-52
+CubeAPI/src/cubemaster/mod.rs
+  s_74eec44bd651c1::t_ccf20f1f290268 1183
+  s_74eec44bd651c1::t_f62b38a035db64 779-785,1181,1213,1810
+  s_74eec44bd651c1::t_21710d2569259f 1182,1214-1216
+  s_74eec44bd651c1::t_72ab3a67f21c41 1180
+  s_74eec44bd651c1::t_3a047da8dd93ee 38-39,117-120,129,1641-1644,1646-1651,1688,1726-1729,1753-1755,1780-1782,2626-2711,2999,3049,3078,3224,3279
+  s_74eec44bd651c1::t_3e71503eeb863a 1808-1809
+web/src/api/generated/schema.ts
+  s_74eec44bd651c1::t_cc10d42bd37180 617-621,947-956,1309-1324,1371-1372,1386-1387
+openapi.yml
+  s_74eec44bd651c1::t_ef31dd68a5d751 1766-1771,2230-2234,2255-2259,2262-2266,2275-2281,2423-2434,2903-2907,2936-2940,2950-2954,2963-2969,3214,3218-3219,3223,3257-3261
+CubeAPI/src/models/mod.rs
+  s_74eec44bd651c1::t_9e834102995b46 478-492
+CubeAPI/src/main.rs
+  s_74eec44bd651c1::t_693ea3710e81e6 113-114,117-119
+CubeAPI/src/services/sandboxes.rs
+  s_74eec44bd651c1::t_6aec40c7a71e45 533
+  s_74eec44bd651c1::t_cac3564d13920f 416
+  s_74eec44bd651c1::t_d7c29ed1b3d740 587,954,1011,4742-4752
+  s_74eec44bd651c1::t_19080e0effb8d2 2356
+  s_74eec44bd651c1::t_4f703c6aa568eb 86,101,195,990,1034,1051,1087,4901
+  s_74eec44bd651c1::t_5a88f86ef2ec48 4845
+  s_74eec44bd651c1::t_1b2b80d6a050a7 5058
+  s_74eec44bd651c1::t_4eb016c332a6db 4713-4741,4753-4760,4915
+  s_74eec44bd651c1::t_6a601870f54e03 4671
+  s_74eec44bd651c1::t_88d9c24da69390 434-440
+  s_74eec44bd651c1::t_3069392b555c24 5148,5229,5302
+  s_74eec44bd651c1::t_e0b903d51122e9 4761
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "8b99747dc522108df72878cc324fe3a23514d3c3",
+  "prompts": {},
+  "sessions": {
+    "s_74eec44bd651c1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b5016d14-7c65-486d-a992-d05e794ba876",
+        "model": "deepseek-v4.1-flash-1017"
+      },
+      "human_author": "wangshuai <ws13021151806@163.com>"
+    }
+  }
+}
