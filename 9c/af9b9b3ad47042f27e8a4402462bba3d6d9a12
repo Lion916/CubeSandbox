@@ -1,0 +1,21 @@
+docs/guide/nested-kvm.md
+  s_74eec44bd651c1::t_462ae57bc309a7 106-112
+docs/zh/guide/nested-kvm.md
+  s_74eec44bd651c1::t_2eac72fd8c7921 74-75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "9caf9b9b3ad47042f27e8a4402462bba3d6d9a12",
+  "prompts": {},
+  "sessions": {
+    "s_74eec44bd651c1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b5016d14-7c65-486d-a992-d05e794ba876",
+        "model": "deepseek-v4.1-flash-1017"
+      },
+      "human_author": "wangshuai <ws13021151806@163.com>"
+    }
+  }
+}
