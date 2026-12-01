@@ -1,0 +1,20 @@
+scripts/ws241/sync-code.sh
+  s_9585399827f911::t_ede3a2fd4e4849 48
+  s_9585399827f911::t_7d707177acac86 35,74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "d6c235bdb070e5eafc302d7af0cca8cf07f562d4",
+  "prompts": {},
+  "sessions": {
+    "s_9585399827f911": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "52694349-db0b-48f2-aa00-537323eb61e7",
+        "model": "xing4.1-flash-preview"
+      },
+      "human_author": "wangshuai <ws13021151806@163.com>"
+    }
+  }
+}
