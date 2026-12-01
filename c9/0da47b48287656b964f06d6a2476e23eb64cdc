@@ -1,0 +1,25 @@
+scripts/ws241/smoke.sh
+  s_afbccb11865864::t_64d22fcc5c1cd4 58-59,63,69
+  s_afbccb11865864::t_eeab652ff61b3e 61
+scripts/ws241/deploy-iter.sh
+  s_afbccb11865864::t_f3a6162aefaad1 31-32
+  s_afbccb11865864::t_bc2e8d49c81f47 147-148
+  s_afbccb11865864::t_c5207051804f73 18-21
+  s_afbccb11865864::t_1c912d71225e1c 123-128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "c90da47b48287656b964f06d6a2476e23eb64cdc",
+  "prompts": {},
+  "sessions": {
+    "s_afbccb11865864": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5496019f-6410-433d-9f70-0ba7f427611f",
+        "model": "xing4.1-flash-preview"
+      },
+      "human_author": "wangshuai <ws13021151806@163.com>"
+    }
+  }
+}
