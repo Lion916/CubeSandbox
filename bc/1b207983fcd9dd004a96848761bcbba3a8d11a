@@ -1,0 +1,19 @@
+scripts/ws241/build-images.sh
+  s_9585399827f911::t_df59f534a8d6c3 83,85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "bc1b207983fcd9dd004a96848761bcbba3a8d11a",
+  "prompts": {},
+  "sessions": {
+    "s_9585399827f911": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "52694349-db0b-48f2-aa00-537323eb61e7",
+        "model": "xing4.1-flash-preview"
+      },
+      "human_author": "wangshuai <ws13021151806@163.com>"
+    }
+  }
+}
