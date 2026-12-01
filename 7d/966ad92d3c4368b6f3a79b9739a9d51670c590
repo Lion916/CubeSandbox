@@ -1,0 +1,30 @@
+scripts/ws241/build-images.sh
+  s_4896b70ce6879f::t_93f7629dcfba38 16,20-22
+  s_4896b70ce6879f::t_417e24380852c4 17-19
+CubeMaster/docker/Dockerfile
+  s_4896b70ce6879f::t_55ece5f1ffbe58 13-14
+CubeOps/Dockerfile
+  s_4896b70ce6879f::t_eb7b71e8e51b10 11-12
+CubeTemplateCenter/docker/Dockerfile
+  s_4896b70ce6879f::t_9a69f5189211af 13-14
+OpsAgent/Dockerfile
+  s_4896b70ce6879f::t_362e4d0ddc6a64 11-12
+cube-lifecycle-manager/Dockerfile
+  s_4896b70ce6879f::t_840f07c1139b0b 17-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "7d966ad92d3c4368b6f3a79b9739a9d51670c590",
+  "prompts": {},
+  "sessions": {
+    "s_4896b70ce6879f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "72b19042-bf69-4fe3-8d1e-11e1e1bc21a5",
+        "model": "xing4.1-flash-preview"
+      },
+      "human_author": "wangshuai <ws13021151806@163.com>"
+    }
+  }
+}
