@@ -1,0 +1,23 @@
+scripts/ws241/build-images.sh
+  s_c594c17c3e1e9f::t_5dc579d1a67079 39,49
+  s_c594c17c3e1e9f::t_30a6c49066be0c 63
+  s_c594c17c3e1e9f::t_739dc45ff3d496 86,90,94
+scripts/ws241/sync-code.sh
+  s_c594c17c3e1e9f::t_8150ae0ce543cf 66-67,79,91,96,107-108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "e2878cba236337d9e419c3ab0e1143f43cc60697",
+  "prompts": {},
+  "sessions": {
+    "s_c594c17c3e1e9f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a5e7b527-5edf-48d2-9c47-db88f107098d",
+        "model": "xing4.1-flash-preview"
+      },
+      "human_author": "wangshuai <ws13021151806@163.com>"
+    }
+  }
+}
