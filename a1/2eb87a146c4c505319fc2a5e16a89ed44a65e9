@@ -1,0 +1,28 @@
+scripts/ws241/sync-code.sh
+  s_afbccb11865864::t_ae19c271fd94f7 71-73,76,90-93,95
+  s_afbccb11865864::t_8987f8ea2525f2 78-89,94,96
+  s_afbccb11865864::t_ce326dfb278a57 105-106
+  s_afbccb11865864::t_108dfb5515a40b 37-38,54-55
+  s_afbccb11865864::t_47ce6ad0e83031 75
+  s_afbccb11865864::t_bbf99ac43bd054 56
+  s_afbccb11865864::t_45bdd12710f001 47,52-53
+  s_afbccb11865864::t_b0b7f8fe7e61ee 39
+  s_afbccb11865864::t_1e48f59005c32c 36
+  s_afbccb11865864::t_5e8eb17e6c11a2 40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "a12eb87a146c4c505319fc2a5e16a89ed44a65e9",
+  "prompts": {},
+  "sessions": {
+    "s_afbccb11865864": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5496019f-6410-433d-9f70-0ba7f427611f",
+        "model": "xing4.1-flash-preview"
+      },
+      "human_author": "wangshuai <ws13021151806@163.com>"
+    }
+  }
+}
