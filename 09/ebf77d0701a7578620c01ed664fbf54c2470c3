@@ -1,0 +1,40 @@
+scripts/ws241/build-images.sh
+  s_66576af65c3e01::t_c8ed513dcd9e49 107
+  s_66576af65c3e01::t_f6c1f527c089a8 57-79
+scripts/ws241/smoke.sh
+  s_66576af65c3e01::t_6c99986ff91892 44
+  s_66576af65c3e01::t_7fb89441bd04d2 46-48
+  s_66576af65c3e01::t_d02affabcff38f 27-31
+scripts/ws241/README.md
+  s_66576af65c3e01::t_4184dd15e13217 62-65
+  s_66576af65c3e01::t_4f5c2d0346d502 21-24
+  s_66576af65c3e01::t_00134502becb78 72-74
+scripts/ws241/sync-code.sh
+  s_66576af65c3e01::t_41aaa21259d041 113
+  s_66576af65c3e01::t_560b3ac8dd79bd 19,21-22
+  s_66576af65c3e01::t_3465171829a082 13-14
+  s_66576af65c3e01::t_802970f4968ce9 10-12,15
+  s_66576af65c3e01::t_0d8512c3b2aabc 29
+  s_66576af65c3e01::t_2b37d8f443a1a7 100-101
+scripts/ws241/deploy-iter.sh
+  s_66576af65c3e01::t_a6e9cd4bc15ee0 152-164,168,170-173,178-179
+  s_66576af65c3e01::t_a33c0975c767c4 119-121
+  s_66576af65c3e01::t_983cc995ea47a4 63-66
+  s_66576af65c3e01::t_f98f49e7531412 180
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "09ebf77d0701a7578620c01ed664fbf54c2470c3",
+  "prompts": {},
+  "sessions": {
+    "s_66576af65c3e01": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c0a14cd6-26a5-43d1-a798-b550c518712e",
+        "model": "xing4.1-flash-preview"
+      },
+      "human_author": "wangshuai <ws13021151806@163.com>"
+    }
+  }
+}
