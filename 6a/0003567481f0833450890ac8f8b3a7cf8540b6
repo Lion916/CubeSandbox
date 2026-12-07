@@ -1,0 +1,19 @@
+scripts/ws241/sync-code.sh
+  s_1f3f5e18ccb2dc::t_00f75ba32522e4 83-84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "6a0003567481f0833450890ac8f8b3a7cf8540b6",
+  "prompts": {},
+  "sessions": {
+    "s_1f3f5e18ccb2dc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "48ec4cca-0bda-4b2b-8b6a-ebe8d987a4d8",
+        "model": "glm-5.3"
+      },
+      "human_author": "wangshuai <ws13021151806@163.com>"
+    }
+  }
+}
