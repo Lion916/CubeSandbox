@@ -1,0 +1,27 @@
+CubeOps/cmd/cubeops/main.go
+  s_c91ea7c8c58dc6::t_db70ffdc086860 45
+CubeOps/internal/config/config.go
+  s_c91ea7c8c58dc6::t_00d19ab13947da 47,491-495
+CubeOps/internal/config/config_test.go
+  s_c91ea7c8c58dc6::t_493eca809578c0 380-388
+CubeOps/internal/logging/logging.go
+  s_c91ea7c8c58dc6::t_49f7918d06f391 24-26,53-59
+CubeOps/internal/logging/logging_test.go
+  s_c91ea7c8c58dc6::t_a6aaa628e7539e 8-10,28-73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "10664f1d0c5c57dfaf0d9a78eb002e4777c85ea5",
+  "prompts": {},
+  "sessions": {
+    "s_c91ea7c8c58dc6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f7485ce8-d8c2-4904-8b41-e28d7dc7081c",
+        "model": "unknown"
+      },
+      "human_author": "wangshuai <ws13021151806@163.com>"
+    }
+  }
+}
