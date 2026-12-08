@@ -1,0 +1,31 @@
+deploy/kubernetes/chart/files/cube-master/conf.yaml
+  s_4aedd76f0bdfb1::t_3bd88ab731dfdf 37
+deploy/kubernetes/chart/files/cube-templatecenter/conf.yaml
+  s_4aedd76f0bdfb1::t_972ccaef3b54cf 21
+deploy/kubernetes/chart/scripts/test-console-logs.sh
+  s_4aedd76f0bdfb1::t_49b0ce2eacfadc 1-44
+deploy/kubernetes/chart/templates/api.yaml
+  s_4aedd76f0bdfb1::t_f9e4db11d51823 73-74
+deploy/kubernetes/chart/templates/ops.yaml
+  s_4aedd76f0bdfb1::t_70f2d3deb99287 49-50
+deploy/kubernetes/chart/templates/proxy.yaml
+  s_4aedd76f0bdfb1::t_7388546656366a 234-235
+deploy/kubernetes/chart/values.yaml
+  s_4aedd76f0bdfb1::t_a6676af7635d73 247-252
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "a4418b5ac5fd5f6d116e5f145b37cae14b07060c",
+  "prompts": {},
+  "sessions": {
+    "s_4aedd76f0bdfb1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2da2ff26-112e-4531-a22b-d2b1adb64d83",
+        "model": "unknown"
+      },
+      "human_author": "wangshuai <ws13021151806@163.com>"
+    }
+  }
+}
