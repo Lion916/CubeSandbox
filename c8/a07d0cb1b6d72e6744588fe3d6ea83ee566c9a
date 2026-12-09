@@ -1,0 +1,43 @@
+CubeMaster/pkg/base/log/types_test.go
+  s_363d2e06e855d2::t_4d4fa147ab62e5 61-70
+CubeMaster/pkg/base/log/log.go
+  s_5104cac62485e5::t_8f76dd7f87576e 35-42
+CubeMaster/pkg/base/log/types.go
+  s_5104cac62485e5::t_e18cf4006e351e 22-23,25
+  s_c91ea7c8c58dc6::t_0f6afcde2d34c0 24
+CubeMaster/pkg/base/log/log_test.go
+  s_5104cac62485e5::t_6ab5eae75b9e6e 1-21,23-34,36-37,42-45,57-58,60-75,77-81,91-92
+  s_c91ea7c8c58dc6::t_ea55ca1e95858d 22,35,38-41,46-56,59,76,82-90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "c8a07d0cb1b6d72e6744588fe3d6ea83ee566c9a",
+  "prompts": {},
+  "sessions": {
+    "s_363d2e06e855d2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fce698ce-f94a-4f6b-9884-9a9a7854b526",
+        "model": "unknown"
+      },
+      "human_author": "wangshuai <ws13021151806@163.com>"
+    },
+    "s_5104cac62485e5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_5104cac62485e5",
+        "model": "unknown"
+      },
+      "human_author": "wangshuai <ws13021151806@163.com>"
+    },
+    "s_c91ea7c8c58dc6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f7485ce8-d8c2-4904-8b41-e28d7dc7081c",
+        "model": "unknown"
+      },
+      "human_author": "wangshuai <ws13021151806@163.com>"
+    }
+  }
+}
