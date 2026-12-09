@@ -1,0 +1,23 @@
+deploy/kubernetes/chart/README.md
+  s_4aedd76f0bdfb1::t_77b06fcef46fe3 52-55
+docs/guide/observability.md
+  s_4aedd76f0bdfb1::t_5752706907e7d4 53,275,293-294
+docs/zh/guide/observability.md
+  s_4aedd76f0bdfb1::t_f70be46864f62a 53,275,293-294
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "cd32d119b14dfb8c5e14b4330c2a130b01062e6f",
+  "prompts": {},
+  "sessions": {
+    "s_4aedd76f0bdfb1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2da2ff26-112e-4531-a22b-d2b1adb64d83",
+        "model": "unknown"
+      },
+      "human_author": "wangshuai <ws13021151806@163.com>"
+    }
+  }
+}
