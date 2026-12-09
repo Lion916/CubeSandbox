@@ -1,0 +1,27 @@
+deploy/kubernetes/chart/templates/proxy.yaml
+  s_6e2a395047106f::t_4f7e58146c1e29 12,331,334,351,356
+CubeProxy/tests/test_admin_access_log.sh
+  s_6e2a395047106f::t_d2359df4de052f 20-21
+CubeProxy/start.sh
+  s_6e2a395047106f::t_cc408fa60fa498 13-14,83,88-89,91,93-100,102-107,109-111,370,372-374
+CubeProxy/nginx.conf
+  s_6e2a395047106f::t_57adcaf7e882da 25,47
+CubeProxy/tests/test_start.sh
+  s_6e2a395047106f::t_2ae8fb1744ef6e 698-700,702-709,711-712,715-717,719-721,725,728-729,732-735,737-740,744-746,748-751,753-755,758-765,769-773,800-803
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "1f1c61704cccb5f3aa2525854768906ed21e0d0e",
+  "prompts": {},
+  "sessions": {
+    "s_6e2a395047106f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_6e2a395047106f",
+        "model": "unknown"
+      },
+      "human_author": "wangshuai <ws13021151806@163.com>"
+    }
+  }
+}
