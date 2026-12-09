@@ -1,0 +1,36 @@
+docs/zh/guide/observability.md
+  s_4aedd76f0bdfb1::t_f70be46864f62a 54,300
+  s_363d2e06e855d2::t_135e57114d5a83 299
+  s_363d2e06e855d2::t_c5817bdd5784fc 52,281
+  s_363d2e06e855d2::t_b8086f83f666ce 280
+deploy/kubernetes/chart/README.md
+  s_4aedd76f0bdfb1::t_77b06fcef46fe3 53-56
+docs/guide/observability.md
+  s_4aedd76f0bdfb1::t_5752706907e7d4 54,300
+  s_363d2e06e855d2::t_825a1eed6e1c51 52,281,299
+  s_363d2e06e855d2::t_54e0305c0feb25 280
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "1030c0327b1c1b529bec461a47370b1e6732481e",
+  "prompts": {},
+  "sessions": {
+    "s_363d2e06e855d2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fce698ce-f94a-4f6b-9884-9a9a7854b526",
+        "model": "unknown"
+      },
+      "human_author": "wangshuai <ws13021151806@163.com>"
+    },
+    "s_4aedd76f0bdfb1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2da2ff26-112e-4531-a22b-d2b1adb64d83",
+        "model": "unknown"
+      },
+      "human_author": "wangshuai <ws13021151806@163.com>"
+    }
+  }
+}
