@@ -1,0 +1,21 @@
+docs/guide/observability.md
+  s_363d2e06e855d2::t_825a1eed6e1c51 51,276,294
+docs/zh/guide/observability.md
+  s_363d2e06e855d2::t_c5817bdd5784fc 51,276,294
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "9c2d24a5b550f9f0e10429d7f5a3d709376cb388",
+  "prompts": {},
+  "sessions": {
+    "s_363d2e06e855d2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fce698ce-f94a-4f6b-9884-9a9a7854b526",
+        "model": "unknown"
+      },
+      "human_author": "wangshuai <ws13021151806@163.com>"
+    }
+  }
+}
