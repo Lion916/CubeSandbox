@@ -1,0 +1,21 @@
+CubeProxy/start.sh
+  s_bcff8128b14c46::t_0e2868b9df0dac 90,93-97,99-106
+CubeProxy/tests/test_start.sh
+  s_bcff8128b14c46::t_58083430d30664 700,702-703,708-727,729,738-751,753,801-802,805
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "7fe26ebe323d7b0e731180f0b34a57359b563d8d",
+  "prompts": {},
+  "sessions": {
+    "s_bcff8128b14c46": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_bcff8128b14c46",
+        "model": "unknown"
+      },
+      "human_author": "wangshuai <ws13021151806@163.com>"
+    }
+  }
+}

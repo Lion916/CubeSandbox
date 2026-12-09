@@ -1,0 +1,23 @@
+CubeMaster/pkg/base/log/log.go
+  s_5104cac62485e5::t_8f76dd7f87576e 35-42
+CubeMaster/pkg/base/log/log_test.go
+  s_5104cac62485e5::t_6ab5eae75b9e6e 1-68
+CubeMaster/pkg/base/log/types.go
+  s_5104cac62485e5::t_e18cf4006e351e 22-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "533a5c83b961f4a6aaa64fe153c661768fa396cc",
+  "prompts": {},
+  "sessions": {
+    "s_5104cac62485e5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_5104cac62485e5",
+        "model": "unknown"
+      },
+      "human_author": "wangshuai <ws13021151806@163.com>"
+    }
+  }
+}

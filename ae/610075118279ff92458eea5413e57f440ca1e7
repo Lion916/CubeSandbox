@@ -1,0 +1,19 @@
+docs/zh/guide/observability.md
+  s_363d2e06e855d2::t_135e57114d5a83 299
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "ae610075118279ff92458eea5413e57f440ca1e7",
+  "prompts": {},
+  "sessions": {
+    "s_363d2e06e855d2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fce698ce-f94a-4f6b-9884-9a9a7854b526",
+        "model": "unknown"
+      },
+      "human_author": "wangshuai <ws13021151806@163.com>"
+    }
+  }
+}
