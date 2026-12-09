@@ -1,0 +1,19 @@
+CubeAPI/src/logging/mod.rs
+  s_363d2e06e855d2::t_0de9d270b33710 19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "0daff7507d99de3b3897066d46e08c516654181b",
+  "prompts": {},
+  "sessions": {
+    "s_363d2e06e855d2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fce698ce-f94a-4f6b-9884-9a9a7854b526",
+        "model": "unknown"
+      },
+      "human_author": "wangshuai <ws13021151806@163.com>"
+    }
+  }
+}
