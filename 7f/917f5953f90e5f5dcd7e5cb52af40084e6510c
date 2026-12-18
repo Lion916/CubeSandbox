@@ -1,0 +1,33 @@
+pkgs/CubeLog/metric.go
+  s_3d2358fb823482::t_adc4dcec2757bb 210-211,213-214
+pkgs/CubeLog/metric_test.go
+  s_3d2358fb823482::t_2d77a0d6b49fca 1-51
+CubeAPI/src/config/mod.rs
+  s_3d2358fb823482::t_72670fc9ddf838 316-317
+  s_3d2358fb823482::t_6cd35bb30fb2c1 75,190-201,205,207,211-219,222-224,245,255-256,282-315,318-319
+  s_3d2358fb823482::t_13c6a83bb31086 206,210
+docs/guide/kubernetes/upgrade.md
+  s_3d2358fb823482::t_c749c47161ee5f 241-242
+CubeOps/internal/server/server_test.go
+  s_3d2358fb823482::t_2d77a0d6b49fca 9,188-194
+pkgs/CubeLog/entry.go
+  s_3d2358fb823482::t_a68e0c45efcdbd 272-283,285
+docs/zh/guide/kubernetes/upgrade.md
+  s_3d2358fb823482::t_c749c47161ee5f 237-238
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "7f917f5953f90e5f5dcd7e5cb52af40084e6510c",
+  "prompts": {},
+  "sessions": {
+    "s_3d2358fb823482": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a281be-573a-7310-80ea-8b9aa29641b6",
+        "model": "deepseek-flash"
+      },
+      "human_author": "wangshuai <ws13021151806@163.com>"
+    }
+  }
+}
