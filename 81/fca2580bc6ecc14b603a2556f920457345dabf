@@ -1,0 +1,1751 @@
+Cubestor/src/backend/overlay/writebehind.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-663
+docs/zh/guide/pvm-deploy.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 142
+CubeMaster/pkg/selector/filter/memfilter.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 43-44,49,51,58,60
+deploy/one-click/tests/test_cube_egress_prepare.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-165
+Cubelet/services/images/cubestor_destroy_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-103
+README_zh.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 130
+CubeMaster/pkg/templatecenter/snapshot_completion_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 11,59-94
+  s_3d2358fb823482::t_878d046ad41c4a 95-96
+Cubestor/src/bindings.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-561
+Cubestor/src/frontend/ublk/worker.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-1404
+CubeTemplateCenter/Makefile
+  s_3d2358fb823482::t_7dd9bba40b8b74 1,42-62
+  s_3d2358fb823482::t_f039fef97521b0 63
+CubeOps/internal/nodemanagement/handler/agent.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 13,56,63
+deploy/kubernetes/chart/scripts/test-ops-global-egress-guard.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-122
+Cubelet/storage/cow/xfscow/doc.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 9
+CubeMaster/pkg/service/sandbox/sandbox_remove_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 101-104,159,164,171,175,282,284,308-325
+  s_3d2358fb823482::t_c835fda4d4ec6e 100
+CubeMaster/pkg/service/sandbox/util.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1147
+CubeTemplateCenter/docker/Dockerfile.dockerignore
+  s_3d2358fb823482::t_7dd9bba40b8b74 18-19
+deploy/one-click/tests/test_cubestor_default_enable.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 113-124,288,292,350-389
+  s_3d2358fb823482::t_a04a3d12585505 390
+docs/guide/network-hardening.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 84-85
+CubeMaster/pkg/templatecenter/template_image_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 66,71,76-77,93-109,994-1034,1771-1772,1828,1922-1923,2422-2423,2502-2503,2597-2598,2638-2639,2695-2696,2783-2784,2821-2822
+.gitignore
+  s_3d2358fb823482::t_7dd9bba40b8b74 97-100,135-138
+Cubelet/internal/cube/server/images/cube_image_pull_route.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 28,59-61,172-174
+Cubelet/plugins/cube/internals/cubes/delete_check.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 105-110,139-144,170-175
+Cubelet/services/cubebox/storage_backend_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 28-29,59,62-63,82-83,89,141,179
+CubeMaster/pkg/templatecenter/snapshot_runtime_ref_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 8,12,15,18-133
+  s_3d2358fb823482::t_aca6504d8d162c 134
+CubeNet/cubevs/global_policy_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-819
+CubeMaster/pkg/service/httpservice/cube/sandbox_create.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 87-90,93-95,97,126-128,185-187
+docs/dev/sandbox-otel-recommendation.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 126-127
+Cubestor/docs/zh/design/reclaim-and-fallback.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 7-8,17,21,29-49,65-66
+  s_3d2358fb823482::t_a43bd221a5166b 67
+pkgs/cubedb/migrate/migrations/mysql/20261212150000_create_global_egress_policy.sql
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-32
+Cubelet/storage/cow_store_ops_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 25,34,36,203,221,233,259-262,264-268,274,276-280,282-283,286
+CubeMaster/pkg/localcache/node_cache.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 71-74,231,262-278,282-284,287-292,294-304,306-314
+CubeMaster/pkg/base/telemetry/middleware.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 19
+CubeMaster/pkg/service/sandbox/sandbox_update_trace_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 355-381
+Cubelet/services/cubebox/destroy_lifecycle_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 121-155
+CubeMaster/pkg/templatecenter/artifact_url_refresh.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 46
+Cubestor/docs/zh/design/control-plane.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 27,40-42,54-56,58,60,62,68,73-74,82,97-98,115
+CubeShim/docs/annotations.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 73,75-79
+CubeMaster/pkg/base/telemetry/telemetry.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 11,14-16,22-26,113,133-143,146-150,154-158,161,165,170,174,178,181-187,189-191,194-200,202-225,230-234,238,242,247
+CubeMaster/pkg/service/sandbox/rootfs_resize_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 58,63,74,82,89,95,100,105,110,128,133,138,181,200,205,209,213,220,222
+CubeOps/internal/server/server.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 17,23,83-84,95-97,108-124,177,193,211,221-223,258-260
+deploy/kubernetes/chart/templates/_node-workloads.tpl
+  s_3d2358fb823482::t_7dd9bba40b8b74 599,684-703,737-740,771-774,865-877,882,948-951,992-997
+Cubestor/docs/en/operations/cubestord.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 3,20-22,28-30,46,48-49,62-66,70-71,89,103,107
+sdk/node/src/config.ts
+  s_3d2358fb823482::t_7dd9bba40b8b74 17-18,98-102
+tests/e2e/sdk_compat/cases/network/test_node_local_service.py
+  s_3d2358fb823482::t_7dd9bba40b8b74 40,42-43,83,232,236,268,295,338
+CubeMaster/pkg/templatecenter/snapshot_create_span_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 480
+Cubelet/pkg/telemetry/telemetry.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 10,14,16,22-26,33-34,78,86-96,99-103,107-111,114,118,123,128,132,136,139-145,147-149,152-181,183-185,189
+CubeObservability/grafana/dashboards/cubesandbox-logs.json
+  s_3d2358fb823482::t_7dd9bba40b8b74 442,452
+docs/guide/multi-node-deploy.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 3,20,22,28-29,34,45,125-126,135-137,150,156,159-160,163,305,335,353
+tests/e2e/global_egress/test_framework.py
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-343
+Cubelet/internal/cube/server/images/cube_image_pull_route_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 31-32,84-97
+  s_3d2358fb823482::t_8e00b2824295dd 98
+Cubelet/services/cubebox/cleanup_template_resolve_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 94
+Cubelet/services/cubebox/template_ops.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 39,41-42,59,94,96,99,248-249,266-267,272-274,304-306,349-350,384-385,441-442,877-878,922-924,929-947,961-965,1012,1021,1028
+deploy/kubernetes/chart/scripts/cleanup-node-host.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 98
+tests/e2e/sdk_compat/cases/network/test_port_scoped_allow.py
+  s_3d2358fb823482::t_7dd9bba40b8b74 14-15,18,26,28-29,45-51,53-56,98-99,113,133-134,137-143,147-208
+CubeAPI/src/handlers/sandboxes.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 277
+CubeProxy/tests/metrics_test.lua
+  s_3d2358fb823482::t_7dd9bba40b8b74 252-261
+Cubestor/src/bin/cubestord.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 140,143-145,150-152,157-158,160-165,273,460-464,531-573,583-589,603
+deploy/kubernetes/operator/strategy_pause_resume_upload_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 23-24,54
+CubeNet/cubevs/global_policy.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-234
+tests/e2e/global_egress/ops_client.py
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-289
+CubeEgress/nginx.conf
+  s_3d2358fb823482::t_7dd9bba40b8b74 40,151,178,224,239-244
+docs/architecture/network.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 50,196,198-201,203,248,279,283,297
+CubeOps/internal/nodemanagement/model/global_egress.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-26
+Cubelet/pkg/constants/const.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 206,223,248-264
+Cubelet/storage/cow/remote.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 73-77,80-81
+Cubelet/storage/hybrid_image.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-285
+CubeMaster/pkg/service/sandbox/util_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 329,345-346
+  s_3d2358fb823482::t_3968fee11cce77 347
+CubeNet/cubevs/dump.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 205-206,223-224,580-598
+  s_3d2358fb823482::t_770309f5d83d6f 599
+CubeMaster/pkg/selector/filter/memfilter_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-152
+CubeMaster/pkg/service/sandbox/cubelet_list_error.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-38
+CubeNet/cubevs/portmap_hairpin_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 92-94,180-207,563,592
+CubeOps/cmd/cubeopscli/commands/cluster/cluster.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 48
+deploy/one-click/observability/install.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 7,12-13,115-131,219-220,223-235,237-246,248,252-257,262,265,267,269-275,277,294-303,305-306,345-349,360-361,442-449,451-456,459,469-471,480,485-495,500-507,509
+CubeMaster/pkg/service/sandbox/sandbox_list_pause_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 39,47,70,188,310,323
+docs/dev/templatecenter-design.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 16-18,161-174,185-187,408
+cubecow/src/engine/reflink.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 990
+docs/guide/cubeproxy-metrics.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 15,25,27-28,114-120
+  s_3d2358fb823482::t_5e2617e64b5ba5 121
+CubeMaster/pkg/service/sandbox/sandbox_run.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 147,280,594-597,610,617,621,627,630,673,675,679,681-683,851-852,876-877,879
+docs/zh/guide/cli-tools.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 12,16,99-103,109,113
+OpsAgent/internal/upstream/client_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 76-130
+tests/e2e/sdk_compat/README_zh.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 106-118,440-442
+OpsAgent/internal/upstream/client.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 14-15,83-120
+  s_3d2358fb823482::t_02a303f09e980a 121
+Cubelet/services/cubebox/resume_create_e2e_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 21,361-520
+deploy/kubernetes/chart/files/cube-observability/grafana/dashboards/cubesandbox-cluster.json
+  s_3d2358fb823482::t_7dd9bba40b8b74 108,114,121-122,128,138-139,146-147,178-179,185,195-196,203-204,235-236,242,244,252-253,261,284-285,291,301-302,310,333-334,340,350-351,358-359,367,390-391,397,399,407-408,416,439-440,446,453-455,458,460,462,470-474,478-482,486-490,501-517,519
+docs/guide/offline-deploy.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 63
+pkgs/proto/services/snapshot/v1/snapshot.proto
+  s_3d2358fb823482::t_7dd9bba40b8b74 13-16,25,42,48
+pkgs/CubeLog/entry.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 14,18-35,135-138
+  s_3d2358fb823482::t_58304f55b2514c 139
+Cubestor/docs/en/design/volume-format.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 122-127,168-175,184-188,190,227
+deploy/pvm/build-pvm-guest-vmlinux.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 5,37
+CubeShim/shim/src/sandbox/config.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 8,12,290-334,772-860
+deploy/one-click/scripts/cubestor/check.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 54-56,67-75,94-96,109,113,118-122,128-129,135,146-147,153-227
+Cubelet/storage/hybrid_publish_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-260
+CubeObservability/grafana/generate_dashboards.py
+  s_3d2358fb823482::t_7dd9bba40b8b74 13-15,39,42-43,48,50,52,54,67,109-132,134-256,259-260,267,269,271,277-279,292-297,304-306,309,313,315-317,320-321,326-381,389-410,412,470,484
+CubeMaster/pkg/pausesnap/delete_paused_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 18-19,103,107,110,114,119-120,123,125-126,128-129,133-134,404-445
+  s_3d2358fb823482::t_73e3d319323c42 446
+Cubestor/tests/verify/src/regression.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 92-94,577-579,684-685,1356-1525
+  s_3d2358fb823482::t_12d9f04e2008fc 1526
+deploy/kubernetes/chart/templates/templatecenter.yaml
+  s_3d2358fb823482::t_7dd9bba40b8b74 111-113,151
+docs/guide/kubernetes/install.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 172-181,448
+deploy/kubernetes/operator/controller.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 10,39-40,256,651,657-660,662,688-690,693-748
+CubeMaster/pkg/templatecenter/snapshot_tombstone_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 108,657,665,675,680,685,691-696
+.claude/commands/review-pr.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 21
+Cubelet/go.mod
+  s_3d2358fb823482::t_7dd9bba40b8b74 38,161,204,228,241-242
+Cubestor/Cargo.toml
+  s_3d2358fb823482::t_7dd9bba40b8b74 27
+CubeTemplateCenter/pkg/image/ext4.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 193-242,271-283,296-299,302,313,319,322,360-363,366,372,376,380,393,397,399-402,404,409,415,418
+CubeMaster/pkg/service/sandbox/webhook_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 144,179,273,360,378,425,448
+CubeShim/shim/src/hypervisor/cube_hypervisor.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 329-332,423-428
+deploy/kubernetes/chart/templates/master.yaml
+  s_3d2358fb823482::t_7dd9bba40b8b74 70-73,106
+Cubelet/pkg/utils/process_reap_other.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-15
+CubeMaster/pkg/service/sandbox/cubelet_list_error_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-32
+docs/zh/guide/multi-node-deploy.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 3,20,22,28-29,34,45,117-118,127-129,142,148,151-152,155,297,327,345
+scripts/bump-image.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 6,38
+tests/e2e/sdk_compat/docs/zh/test-coverage.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 121-122
+Cubelet/plugins/cube/internals/cubes/local.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 13,20-21,28-31,72-81,86-137,153-160,162-165,167-173,177,185-186,196-204,210-221,228,236-251,258,266-271,274,276,292-298,307-312
+Cubestor/docs/en/design/constraints.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 7-8
+CubeShim/protoc/src/shim_ext.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 38-42,179-264,295-325,353-367,389-403,467-491,513-517,698,703-708
+CubeMaster/go.mod
+  s_3d2358fb823482::t_7dd9bba40b8b74 43,175,219-220
+Cubelet/services/cubebox/cleanup_template_keep_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 13,77-174
+CubeMaster/pkg/remotestatus/reconciler.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 5,86,114-115,117,152-157
+Cubestor/docs/en/operations/configuration.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 16-17,23-24,37-40,62-66,84-87,90-104,122
+CubeMaster/pkg/service/httpservice/cube/ownership.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 9-10,22,24,32-34,39-51,56-57,215,220-240,273,309-345,348-404,406-509
+Cubestor/src/core/backend.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 71-77
+docs/guide/security-proxy.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 4-22,32-33,220-221,296,460-461
+docs/guide/tutorials/template-from-image.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 66-81,176
+cubecow/src/bin/cubecow_cli.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 8
+deploy/one-click/systemd/cube-sandbox-cube-templatecenter.service
+  s_3d2358fb823482::t_7dd9bba40b8b74 20-22
+docs/zh/guide/network-policy.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 57-65,74-76,118-124,144,158,173,216-221,259,309,325,338,340,365-371,373,376,385,391,396,398,402-404,430,464,470,526,566,575-577,595,673,789-790,793-796,820,829-830,841,850-1011
+deploy/kubernetes/operator/strategy_pause_resume.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 135,285
+Cubelet/plugins/workflow/rollback_scheduler_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-283
+deploy/kubernetes/chart/files/cube-observability/grafana/dashboards/cubesandbox-network.json
+  s_3d2358fb823482::t_7dd9bba40b8b74 29,37,45,112,115,134,137,160,163,182,188,195-196,202,204,212,244,250-251,262,270,302-303,308-309,320-321,328-329,360-361,366-367,378-379,386-387,395,418-419,424-425,435-436,444,467-468,473-474,476,484-485,516,522-523,525,534,566,573,584
+CubeMaster/pkg/service/httpservice/cube/template_delete_by_id_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-232
+docs/guide/resource-metrics.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 146-147
+CubeMaster/pkg/base/telemetry/telemetry_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 9,196-198,201,209-210,212-214,216-234,325,423-459
+  s_3d2358fb823482::t_b80b74e64bbf26 460
+CubeOps/Dockerfile
+  s_3d2358fb823482::t_7dd9bba40b8b74 22
+Cubelet/services/cubebox/snapshot_base_memory_fallback_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 409,430,449,456,496-617
+docs/zh/architecture/network.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 50,196,198-201,203,248,279,283,296
+docs/zh/guide/node-operations.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 10,12,33,102-103,309,312,317-323,333-335,338,340-344,355,359,362-363,365
+pkgs/globalegress/Makefile
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-10
+openapi.yml
+  s_3d2358fb823482::t_7dd9bba40b8b74 224,236,681,685,697,701,703,709,715,726,730,742,746,748,754,760,804,1381,1393,1618-1623,1660-1665,1764-1782,1891-1899,1949,1969-1974,2016,2465-2474,2495-2499,2502-2506,2515-2531,2662,2737-2739,3076,3163-3172,3201-3205,3215-3219,3228-3244,3509,3513-3514,3518,3542,3546-3547,3551-3552
+docs/zh/guide/cubeproxy-metrics.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 15,25,27-28,114-120
+  s_3d2358fb823482::t_4421a0101dd9a9 121
+OpsAgent/internal/agent/agent.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 47-54,65
+tests/e2e/global_egress/README_zh.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-50
+web/src/locales/zh-TW/snapshotDetail.json
+  s_3d2358fb823482::t_7dd9bba40b8b74 27
+CubeMaster/pkg/templatecenter/store_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 982,984-993,996,998,1000,1006,1009,1011-1044,1052-1062,1064
+  s_3d2358fb823482::t_4c6e1b59e8fbab 1063,1065
+docs/zh/guide/tutorials/template-from-sandbox.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 21-30
+docs/guide/high-availability/data-plane.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 278
+deploy/one-click/tests/test_observability_scope.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 51,54-62,64-65,77,85-88,95,208-209,213-216,218,220-234,259-274,286-352,354-380
+tests/e2e/global_egress/test_dataplane.py
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-513
+tests/e2e/sdk_compat/env.example
+  s_3d2358fb823482::t_7dd9bba40b8b74 152-153
+CubeMaster/pkg/task/handlers.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 310,335
+CubeMaster/pkg/base/constants/snapshot_backend_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 7-10,23-24,51,55-56,73-75,96,101,106-107,111,113-115,117-120
+web/src/pages/Templates.tsx
+  s_3d2358fb823482::t_7dd9bba40b8b74 55,520,522
+Cubelet/services/cubebox/storage_metrics_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 11-12,61-79
+  s_3d2358fb823482::t_dfba1f7e8617c4 80
+Cubelet/storage/cow/store_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 14-15
+Cubestor/src/frontend/nbd/pool.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 26-27,31,482-502,506,567-568,572,610,663-664,667-672,674,678,729-787
+deploy/kubernetes/chart/templates/_node-otelcol.tpl
+  s_3d2358fb823482::t_7dd9bba40b8b74 197-215,217-229,233,255-258,265-297,332-334,336,345,354-357,359-361,366,369-370,424-431,434,444-452,468-470,531-532,546-554,564-565,576-587,599,601
+CubeMaster/pkg/templatecenter/redo.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 532-541,699-711,714,725,766-772
+CubeMaster/pkg/service/sandbox/evacuate_snapshot_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 39,219,222,224,230
+CubeOps/internal/nodemanagement/store/status.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 42-51
+docs/guide/lifecycle.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 147-148
+OpsAgent/cmd/ops-agent/main.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 24,47-50
+pkgs/blobstore/README.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 132
+pkgs/proto/doc/api.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 204,234,320,357,390,986,1351,1424,1645,1696,1979,2259,2575,2592,2614,2632-2635
+tests/e2e/global_egress/test_port_limits.py
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-35
+Cubelet/services/cubebox/appsnapshot.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 23,37,50-79,110-113,116-117,205-211,213-214,786-787,1075
+Cubestor/docs/zh/design/data-plane.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 3,16,103,107,109,111-113,115-124,126,128-138,140,142,144
+deploy/kubernetes/images/scripts/cube-node-entrypoint.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 75,90,148,150-154,167,183
+CubeMaster/pkg/nodemeta/service.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 211-214,216-224,226,229-232,234,238,241
+CubeMaster/pkg/templatecenter/snapshot_ops.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 193,195,220,222,245,341,422,424-425,458,488,491,535-538,593,633-634,636,653,739,767,786-808,812,816-817,835,844,846,849-851,864,878,882,911-913,918,1214,1216,1255-1257,1263,1821,1823,1829
+CubeOps/internal/handler/sdk_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 871-889,1078-1096
+  s_3d2358fb823482::t_75448f95dbebdf 1097-1098
+deploy/kubernetes/chart/templates/observability.yaml
+  s_3d2358fb823482::t_7dd9bba40b8b74 37-38,41,287-295,382-389,549-550,571-572
+tests/e2e/global_egress/test_policy_api.py
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-142
+CubeOps/internal/nodemanagement/service/global_egress.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-228
+CubeMaster/tools/schedsim/go.mod
+  s_3d2358fb823482::t_7dd9bba40b8b74 66,123-124
+deploy/one-click/cubeproxy/docker-compose.yaml.template
+  s_3d2358fb823482::t_7dd9bba40b8b74 11
+OpsAgent/internal/config/config_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 34,39
+pkgs/cubedb/migrate/migrations/mysql/20261215040914_pause_snapshot_origin_machine_type.sql
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-28
+CubeOps/internal/store/nodemanagement_store_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 8,67-69,459-575
+Cubelet/services/cubebox/storage_backend.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 20-21,35,113
+Cubestor/docs/zh/design/storage-plugin.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 88-90
+deploy/pvm/test-pvm-setup-rpm.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 11,64
+tests/unittest/unit-test-matrix.jq
+  s_3d2358fb823482::t_7dd9bba40b8b74 21,26,52,57,69,94-97
+  s_3d2358fb823482::t_ff8eb54b5d5d9a 98-99
+.github/workflows/one-click-checks.yml
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-142
+Cubelet/services/cubebox/resume_rollback_linux_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-203
+CubeOps/internal/config/config.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 101-111,681-698
+web/src/locales/zh/templates.json
+  s_3d2358fb823482::t_7dd9bba40b8b74 102,106
+CubeMaster/pkg/service/sandbox/sandbox_info_pause_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 24-26,29-69,354,380,410,422,445,466,490,498,676-734
+  s_3d2358fb823482::t_cba7ae1378513d 735
+Cubestor/src/lib.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 22,36
+deploy/one-click/env.example
+  s_3d2358fb823482::t_7dd9bba40b8b74 188-189,217-221,263-264,334-335,357-358,363-364,368,390-392,466,498-507,573-578,580-581,586-587,590-594,606-609,614-617,623-625,627,636-639
+deploy/kubernetes/chart/templates/api.yaml
+  s_3d2358fb823482::t_7dd9bba40b8b74 47-48,83-84
+.claude/agents/cube-project-reviewer.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 3,29,45,50-51
+deploy/one-click/README.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 27,62,64,170,200,217,238-240,243-244,266,318-331,360-439,458-472,816
+CubeMaster/pkg/restoreplace/placement.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 7,9-10,59-60,65-69,116-117
+cubecow/examples/cubecow_api_smoke/main.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 8-10,25,47,61,182,366,761,763
+CubeMaster/pkg/templatecenter/snapshot_table.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 140,205,229
+CubeProxy/lua/sandbox_backend.lua
+  s_3d2358fb823482::t_7dd9bba40b8b74 11,113,334,337,342,350
+Cubelet/pkg/utils/process_reap_linux_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-44
+CubeOps/config.example.yaml
+  s_3d2358fb823482::t_7dd9bba40b8b74 122-135
+CubeMaster/pkg/service/sandbox/sandbox_remove.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 43-44,161-162,219-221,290
+docs/guide/cross-node-snapshot/requirements.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 203-224
+CubeMaster/docker/Dockerfile.dockerignore
+  s_3d2358fb823482::t_7dd9bba40b8b74 13-14
+CubeNet/src/session.h
+  s_3d2358fb823482::t_7dd9bba40b8b74 15-18,172-204,327,360,366-375,382,398,404-405,419-420,449-450
+docs/guide/kubernetes/upgrade.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 339-340,342-344
+.github/workflows/ai-attribution-check.yml
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-87
+CubeMaster/pkg/templatecenter/store.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 12,326-328,452-455,724-728,788-865,876-880,884-885,894,896-898,907-911,913,936,950-953,1079-1084,1087,1099,1108,1118,1136,1141,1370-1371,1373-1375,1623,1718,1914-1917,1929-1971,1974,2042,2170-2171,2173-2174,2189,2191,2220-2223,2225,2704-2706
+tests/perf/cubebench_jfs_local.py
+  s_3d2358fb823482::t_7dd9bba40b8b74 259
+CubeMaster/cmd/cubemaster/app/s3lvol_removal_gate.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-103
+CubeObservability/grafana/dashboards/cubesandbox-cluster.json
+  s_3d2358fb823482::t_7dd9bba40b8b74 108,114,121-122,128,138-139,146-147,178-179,185,195-196,203-204,235-236,242,244,252-253,261,284-285,291,301-302,310,333-334,340,350-351,358-359,367,390-391,397,399,407-408,416,439-440,446,453-455,458,460,462,470-474,478-482,486-490,501-517,519
+docs/assets/hybrid-deploy-arch.svg
+  s_3d2358fb823482::t_7dd9bba40b8b74 157
+examples/volume/cos/rpc/README.zh.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 69
+CubeMaster/pkg/templatecenter/image_job_reconciler.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 237-240,256,265,268
+Cubestor/README.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 10,29,49
+deploy/one-click/scripts/systemd/cube-egress-prepare.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 54-72,114,116,140-141,158,160,162,186-187,201,203,211-212
+deploy/one-click/tests/test_runtime_file_safety.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 1532-1613
+  s_3d2358fb823482::t_b78086de2ab9ee 1614
+deploy/kubernetes/chart/scripts/test-s3-addressing-style-guard.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 113-114,187,192
+deploy/kubernetes/chart/README.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 40-43,45-66,69-70,212,806,865-866,868-872,988,990-992,996-1096,1099-1125
+  s_3d2358fb823482::t_ccbb464248b3a1 67-68,71-74
+CubeOps/Dockerfile.dockerignore
+  s_3d2358fb823482::t_7dd9bba40b8b74 19-20
+Cubelet/network/runtime/config.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 25-27
+Cubelet/storage/cubecow_snapshot_artifacts_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 21-22,56,68,75,87,93,102,106,118
+Cubelet/storage/local_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 245-247,259-260,1931,1934-1935,1941-1942,1946-1948,1952,1955,1957,1959,1962,1965-1966,1970,1972-1973,1975-1979,1983-1996,2000,2002-2007,2221,2224-2225,2250,2253,2255,2257,2262,2269,2275-2278,2282,2284-2285,2289,2292,2294,2296,2302,2321-2323,2330,2332,2334,2340,2342,2345,2348,2350,2352,2356-2357,2361,2364-2366,2368,2370,2372,2375,2380
+CubeOps/internal/nodemanagement/store/store.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 44-47,220-255,363-370,543-548
+Cubestor/docs/en/design/overlay-backend.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 95,99-119,132-134,138
+Cubelet/storage/snapshot_catalog_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 21,23,26,35-39,44,48-49,51-52,54,58-59,61-62,66-68,70,73-75,77-78,82,87,90-91,98
+CubeMaster/pkg/service/sandbox/sandbox_update.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 33,35
+docs/.vitepress/config.mjs
+  s_3d2358fb823482::t_7dd9bba40b8b74 235,495
+Cubelet/services/cubebox/rollback_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 11,18,41-57,91,480-537
+pkgs/proto/services/cubebox/v1/volume.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 43-46
+examples/network-policy/README.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 4,10-11,25-34,37-38,49,63-65,79,97-98,116-117,121,123-125,132-134,176,179,182,189-191,195-196,203,212,214-215,219-220,226-227,231,238
+CubeShim/shim/src/service/update_ext.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 30,32-33,51
+CubeAPI/src/routes.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 77,326,370-374
+tests/e2e/webhook/env.example
+  s_3d2358fb823482::t_7dd9bba40b8b74 48
+CubeMaster/pkg/templatecenter/request_validation.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 15,195-206,240-305
+  s_3d2358fb823482::t_5f30fffe2ce36c 306
+Cubelet/services/cubebox/pause_package_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 154-163,165-169,247,251,253,256,274-275
+Cubelet/pkg/config/config.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 13,21,31-34,199-200,204-212
+  s_3d2358fb823482::t_19accfa1eee142 213-214
+CubeOps/internal/handler/sdk.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 153-154,166-174,207,251,349-351,354-356,389
+CubeShim/shim/Cargo.toml
+  s_3d2358fb823482::t_7dd9bba40b8b74 48
+.github/workflows/release-sync-images-check.yml
+  s_3d2358fb823482::t_7dd9bba40b8b74 5
+CubeEgress/Makefile
+  s_3d2358fb823482::t_7dd9bba40b8b74 35-36
+Cubelet/internal/cube/server/images/ext4image/utils.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 151-156
+CubeMaster/pkg/service/httpservice/common/res_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-61
+CubeObservability/grafana/dashboards/cubesandbox-sandbox.json
+  s_3d2358fb823482::t_7dd9bba40b8b74 112,115,134,137,156,159,178,184,191-192,198,208-209,216-217,223-225,231-233,241,264-265,270-271,281-282,289-290,298,321-322,327-328,330,338-339,345-347,353-355,361-363,369-371,377-379,387,410-411,417,427-436,444,467-468,474,476,484-485
+Cubestor/docs/zh/design/constraints.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 7-8
+Cubelet/services/cubebox/restart.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 80-84
+CubeMaster/pkg/base/constants/constants.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 101,104,107-109,128-130
+CubeNet/cubevs/port_rules_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 28,38,42-45,57,99-100,165,168-190
+pkgs/telemetry/go.mod
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-29
+Cubelet/storage/jfs_remote.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 54,622-632
+  s_3d2358fb823482::t_ed2a4b6d6779c8 633-634
+Cubelet/config/config.toml
+  s_3d2358fb823482::t_7dd9bba40b8b74 35,145-151
+Cubelet/services/cubebox/pause_span_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 14,50-58
+  s_3d2358fb823482::t_3728dd9bd0cc8d 59-60
+CubeMaster/pkg/localcache/route_events.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 29-33,73-75,98-119,143,159-169,244-256,306-316
+tests/e2e/sdk_compat/cases/volume/test_snapshot_reference.py
+  s_3d2358fb823482::t_7dd9bba40b8b74 28-32,172-180,513,515-519,521-524,610,612-616,618-621,703-716,730-743,764-777
+deploy/kubernetes/operator/strategy_pause_resume_api.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 34-45,60-63,65-73,107-108,125-130,137,142-159,192-195
+  s_3d2358fb823482::t_7a0f3da4fc36ec 196
+CubeMaster/pkg/service/httpservice/cube/sandbox_create_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 396
+deploy/one-click/scripts/systemd/cubeops-start.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 82-84
+deploy/kubernetes/images/cube-node/Dockerfile
+  s_3d2358fb823482::t_7dd9bba40b8b74 55
+CubeMaster/pkg/service/httpservice/cube/cubeboxutil.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 37-43,446-447,535-536,539,545-546,549,572,574-575,578,593-594,597,988-991,1015,1147-1153
+Cubestor/tests/README.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 59-110,155
+CubeObservability/grafana/dashboards/cubesandbox-node.json
+  s_3d2358fb823482::t_7dd9bba40b8b74 112,115,130,136,143-144,150,152-153,161-162,170,193-194,200,210-211,218-227,258-259,265,275-276,284,307-308,314,316,324-325,356-371,377,387-388,395-396,401-407,410-412,443-444,449-450,460-461,468-469,475-477,485,508-509,515,517,525-526,533-534,541-542,550,573-574,580,582,590-591,598-599,604-610,613-623,631,654-656,659-661,671-675,680,697
+Cubelet/pkg/masterclient/client.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 64-90,117-120
+Cubelet/services/cubebox/resume_rollback.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-390
+CubeMaster/pkg/service/sandbox/sandbox_view_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 121
+Cubelet/services/cubebox/template_commit_span_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 17,100,120-128,130-148
+CubeTemplateCenter/pkg/build/build_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 7,9-14,16-17,22,24,27-29,157-264
+  s_3d2358fb823482::t_78ef86f1e6402a 265
+CubeShim/docs/shimapi/hotplug-virtiofs.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 57-61
+CubeOps/internal/nodemanagement/service/service_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 933-971
+examples/volume/cos/binary/README.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 86
+CubeTemplateCenter/pkg/image/build_marker.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 23-24
+CubeMaster/cmd/cubemaster/app/s3lvol_removal_gate_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-154
+.github/workflows/unit-test-check.yml
+  s_3d2358fb823482::t_7dd9bba40b8b74 22,24,60,62,103,116,191,204,379
+CubeMaster/pkg/localcache/export.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 217-234
+CubeMaster/pkg/selector/filter/cpufilter.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 43,48,50
+docs/zh/guide/hybrid-deploy.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 66,1052,1292,1299
+Cubelet/pkg/cubelet/versioninfo/collector_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 44
+deploy/kubernetes/images/README.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 102,122-126
+deploy/pvm/configs/pvm_host
+  s_3d2358fb823482::t_7dd9bba40b8b74 3,5,1900,1937,2000,2003,2197,2278,2322-2323,3152,4203,5307,5312,5346,5391-5392,5404,5426-5434,5441,5449-5450,5463,5485,5487-5488,5491,5519,5530-5531,5533,5536,5538,5540,5587-5588,5593,5609,5616,5621,5632,5634,5649,5715,5731,5734,5748,6257,6282,6421,7567,7569,8095
+docs/guide/hybrid-deploy.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 66,1051,1292,1299
+Cubestor/docs/zh/design/architecture.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 5,11,18,40,59,76,122,124
+CubeMaster/tools/schedsim/README.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 188,206-207
+CubeMaster/pkg/service/httpservice/common/res.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 8,96-115
+  s_3d2358fb823482::t_a89b802981ab85 116-117
+CubeShim/shim/src/sandbox/net.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 183-316
+CubeNet/src/tcp.h
+  s_3d2358fb823482::t_7dd9bba40b8b74 224,228
+Cubestor/docs/zh/design/ratelimit.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 18
+CubeNet/cubevs/egress_policy_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 49,604-605,611,626-627,645,713,715-746,881-882
+  s_3d2358fb823482::t_725ea9ca6db2ba 883
+Cubelet/services/cubebox/resume_rollback_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-738
+Cubelet/services/cubebox/rollback_span_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 120-123
+Cubelet/storage/hybrid_store_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 77-84,106-108,320-321,449,480,485-487,491,500,512-525,527,529-530,535-536,539-579,719,955,957-976,981,989,993-1000,1005-1006,1270,1302-1304,1317,1333-1334,1358,1366-1369,1375,1379-1382,1386,1388-1389,1410,1752,1754,1817,1842,2138,2148,2155,2157,2164-2166,2168-2169,2174-2186,2188,2195,2224-2296,2372-2374,2376-2385,2395-2396,2448,2561-2562
+CubeMaster/pkg/service/httpservice/cube/update.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 34
+Cubelet/services/cubebox/snapshot_base_memory.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 126-127,248-250,258,268,338-347,377-383,452-454,509-510,539,542-544,580-583
+deploy/one-click/tests/test_cubestor_reclaim_env.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 50-51,131-178
+  s_3d2358fb823482::t_a0dc6064f6882a 179
+hypervisor/vmm/src/serial_manager.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 17,33-45,92-193,199-200,204,228-230,236-249,253,258,260-262,275-276,280,317-323,326,334-338,343-344,349,365,387-389,392-437,439-447,471-480,496-806
+Cubelet/network/plugin_tap.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 249,296,300-305
+CubeMaster/pkg/scheduler/selctx/selectcontext.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 119-120
+deploy/one-click/scripts/systemd/cubetemplatecenter-start.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 47
+hypervisor/vmm/src/device_manager.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 18,2020-2021,5084-5179
+OpsAgent/tasks/globalegress/handler_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-149
+tests/e2e/sdk_compat/cases/volume/test_node_restart_refcount.py
+  s_3d2358fb823482::t_7dd9bba40b8b74 13-14,29,58-60,143-156,319,332
+tests/e2e/global_egress/conftest.py
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-178
+docs/zh/guide/resource-metrics.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 149-150
+deploy/kubernetes/operator/workloads_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 473,476,479,481,504,873
+CubeMaster/pkg/templatecenter/snapshot_delete_remote_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 62
+Cubelet/services/cubebox/trace.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-266
+CubeMaster/pkg/base/constants/snapshot_backend.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 25,36-37,42-44,50-51,105,107,112,116
+docs/guide/pvm-deploy.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 142
+CubeMaster/pkg/templatecenter/node_cleanup_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-634
+CubeNet/cubevs/netpolicy.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1143
+Cubelet/services/snapshot/service_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 63,69,74,78,143
+Cubelet/cmd/cubecli/commands/cubebox/debug_rollback.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 75
+CubeOps/cmd/cubeopscli/commands/node/node.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 72-73,268-270,281-348
+  s_3d2358fb823482::t_d02e263f9597ee 349
+deploy/one-click/tests/test_release_manifest_contract.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 34,64
+CubeMaster/pkg/service/httpservice/cube/trace.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-37
+hypervisor/virtio-devices/src/epoll_helper.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 22,108,116-119,194-197
+Cubelet/plugins/cube/internals/cubes/restart.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 32-37,73-78
+sdk/node/test/sandbox.test.ts
+  s_3d2358fb823482::t_7dd9bba40b8b74 126-163
+CubeMaster/pkg/service/httpservice/cube/snapshot.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 174,402,413,454-456,481,550,569,574,642-644
+docs/guide/sandbox-to-sandbox.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 167,195-197
+Cubelet/plugins/cbri/cubeboxcbri/create_sandbox_shared_image_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-132
+Cubelet/plugins/workflow/trace.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-19
+Cubelet/services/cubebox/pause_cow_failure_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 57-58,62-63,66-67,73,78,85,96,98,120-121,128,132,137-139,144
+CubeMaster/pkg/templatecenter/template_commit_redo.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-474
+CubeOps/internal/nodemanagement/handler/global_egress.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-79
+CubeMaster/pkg/templatecenter/template_commit_distribute_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-472
+CubeTemplateCenter/pkg/image/layerstream_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-887
+CubeMaster/pkg/service/sandbox/sandbox_list.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 126-128
+Cubelet/storage/snapshot_layout.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-256
+deploy/one-click/tests/test_s3lvol_removal_gate.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-206
+docs/assets/hybrid-deploy-arch-zh.svg
+  s_3d2358fb823482::t_7dd9bba40b8b74 157
+deploy/kubernetes/operator/workloads.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 280
+docs/guide/volume.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 240-260
+deploy/kubernetes/chart/templates/ops.yaml
+  s_3d2358fb823482::t_7dd9bba40b8b74 57-91
+Cubelet/services/cubebox/restartmgr.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 472-473,480-482
+  s_3d2358fb823482::t_2a5f319acc45db 483-484
+Cubestor/docs/zh/protocol/ublk.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-91
+CubeTemplateCenter/pkg/image/types.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 29-36,42-49,118-121
+  s_3d2358fb823482::t_978f03132085c9 122
+sdk/go/sdk_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 2089-2096,2105,2119-2130
+tests/e2e/sdk_compat/cases/lifecycle/test_webhook_storage.py
+  s_3d2358fb823482::t_7dd9bba40b8b74 3,22-23
+Cubelet/storage/pluginvolume_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 15,218-256
+  s_3d2358fb823482::t_4ff043ccdb2543 257
+CubeMaster/pkg/templatecenter/template_commit_redo_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-871
+CubeNet/src/nodenic.bpf.c
+  s_3d2358fb823482::t_7dd9bba40b8b74 23-26,84,102-113
+CubeMaster/docker/Dockerfile.cubemastercli
+  s_3d2358fb823482::t_7dd9bba40b8b74 26,38,75,83
+CubeMaster/pkg/service/httpservice/cube/ownership_cleanup_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-367
+CubeMaster/pkg/templatecenter/jfs_template_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 33
+.github/workflows/build-check.yml
+  s_3d2358fb823482::t_7dd9bba40b8b74 17-19,21,43-45,47,265-267
+  s_3d2358fb823482::t_7131f58d1033c7 268
+CubeNet/src/egress_policy_test.bpf.c
+  s_3d2358fb823482::t_7dd9bba40b8b74 47-48,63,66,69,77-85,87
+  s_3d2358fb823482::t_b7e7bd51438e42 86,88-91
+CubeTemplateCenter/pkg/build/build.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 15,103-108,160-161,170-172,175,187-188,190,252-255,261,271,278,284-285,291,343,357-375,377-381,383-387,392-393,406-409,411,430-434,436,582-585,587,888-909
+  s_3d2358fb823482::t_2483c019adf200 910
+pkgs/CubeLog/go.mod
+  s_3d2358fb823482::t_7dd9bba40b8b74 17
+deploy/kubernetes/chart/files/cube-observability/grafana/dashboards/cubesandbox-logs.json
+  s_3d2358fb823482::t_7dd9bba40b8b74 442,452
+CubeMaster/pkg/base/constants/template.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 16
+CubeNet/cubevs/port_rules.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 48-50,216-218
+CubeMaster/pkg/service/sandbox/evacuate.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 449,805,807
+web/src/api/client.ts
+  s_3d2358fb823482::t_7dd9bba40b8b74 52
+CubeObservability/grafana/dashboards/cubesandbox-network.json
+  s_3d2358fb823482::t_7dd9bba40b8b74 29,37,45,112,115,134,137,160,163,182,188,195-196,202,204,212,244,250-251,262,270,302-303,308-309,320-321,328-329,360-361,366-367,378-379,386-387,395,418-419,424-425,435-436,444,467-468,473-474,476,484-485,516,522-523,525,534,566,573,584
+CubeMaster/tools/schedsim/sim/metrics_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 50-53
+CubeOps/internal/nodemanagement/service/fake_store_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 36-39,43,47,93,218-252,351-353,381-387
+deploy/one-click/tests/test_observability_network_scrape.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 69,74,79,81,83,85,91-97,99-100,102,129-132,134-135,137
+tests/e2e/global_egress/test_cli.py
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-216
+CubeTemplateCenter/docker/Dockerfile
+  s_3d2358fb823482::t_7dd9bba40b8b74 32,46,63,65-68,78,88-92
+docker/README.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 8
+Cubestor/docs/zh/operations/upgrade.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 3,15,19,23,38-48
+  s_3d2358fb823482::t_d5e79111984cdb 49
+CubeOps/cmd/cubeopscli/commands/cluster/global_egress.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-395
+Cubelet/services/cubebox/pause_cow.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 139-140,243,266,389-390,392,544,632,663,773,1063
+deploy/one-click/observability/otelcol/install.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 10-13,32-46,135-138,275-279,358-374,376-380,409-419,442-453,459-460,470-484,535-539,543-547,799,807,822
+Cubelet/services/cubebox/cubestor_shared_image_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-129
+CubeEgress/lua/access_phase.lua
+  s_3d2358fb823482::t_7dd9bba40b8b74 72,333,464
+docs/zh/guide/network-hardening.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 78-79
+CubeOps/internal/nodemanagement/model/constants.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 54,56-59
+Cubelet/pkg/rollback/coordinator.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-569
+deploy/pvm/configs/README.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 15
+docs/zh/guide/tracing.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 50-61,67,80
+cubecow/docs/cubecow-api.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 28,41,96-97,99,116,182
+Cubestor/src/backend/overlay/mod.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 22,30-34,63-77
+  s_3d2358fb823482::t_1f6b01f05cbfa2 78
+Cubestor/src/frontend/mod.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 19
+examples/network-policy/network_allowlist.py
+  s_3d2358fb823482::t_7dd9bba40b8b74 5,9,12-14,27,40,44,46,50
+examples/network-policy/network_dynamic_update.py
+  s_3d2358fb823482::t_7dd9bba40b8b74 9,15,19-21,56,61,196,202,218,220,222,227-230,269-270
+CubeAPI/src/services/sandboxes.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 48,724,729-735,1088-1096,1100-1101,1103-1106,1500-1506,1513,1515,1566-1569,1587-1590,2481-2482,3228-3283
+  s_3d2358fb823482::t_2a6c31d05551dc 3284
+CubeAPI/src/cubemaster/mod.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 78,97,113,134,159,178,197,213,229,245,262,283,322,340,361,382,417,433,449,468,484,505,516,523,539,557,573,581,599,607,618,844,1093-1099,2287-2291,2296,2309-2314,2328-2330,2338-2340,2347-2350,2573,2641
+  s_3d2358fb823482::t_995ff1b1d92aaf 2642
+Cubelet/services/cubebox/destroy_shim_wait.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 23,32-38,83-85,158-164,172-176,187,189-191,241,269-270,286,296-297,318,324,328-331,340,359,361-362,367,373-379,392,397-404,411-415,422-427,431,433-440,442-449,451-453,482,491-529,644-645,718-731
+  s_3d2358fb823482::t_5de8027ffe395d 732
+OpsAgent/tasks/registry.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 12,24-28
+  s_3d2358fb823482::t_f0922557b0f118 29
+pkgs/cubedb/migrate/migrate_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 72-115,463,477,484-487
+  s_3d2358fb823482::t_cbe17dee57a9e5 488
+CubeMaster/pkg/remotestatus/reconciler_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 44,51,59,67,144,167,194,319,321,331,336
+Cubelet/network/runtime/cubevs_adapter.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 67,138-141,145,178,193
+Cubelet/services/cubebox/service.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 13,38,227-231,238,275,390-395,418-419,422-435,438-456,458,609-626,648-652,679-683,871-872,882,944-946,970-972,1004-1017,1036-1038,1250-1251,1255-1262,1265-1270,1272,1281,1283,1340,1342,1346-1350,1352-1354,1356-1361,1364,1430-1444,1517-1519
+CubeMaster/pkg/service/sandbox/sandbox_resume_pause_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 23,27-28,36-37,41-89,101-113,123,150-158,168-173,296,334,515,684-726,731,830,868
+CubeOps/internal/nodemanagement/handler/global_egress_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-105
+deploy/kubernetes/chart/templates/NOTES.txt
+  s_3d2358fb823482::t_7dd9bba40b8b74 75,77,107
+docs/zh/guide/self-build-deploy.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 364-367,372
+  s_3d2358fb823482::t_e96c3f80ec2300 373
+CubeMaster/pkg/task/node_lost.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 33-37
+Cubestor/src/observe.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 420-465,646,683,953-955,972-1046,1128-1139
+  s_3d2358fb823482::t_64e6e24b8db2d4 1140
+CubeTemplateCenter/pkg/tcconfig/config.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 114-117,160
+CubeMaster/pkg/service/sandbox/sandbox_resume_pause.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 53-57,59,62,143,180-181,266,364,543-545,650-652,779,793,854-858,873,920-922,1352
+pkgs/cubedb/migrate/migrations/postgres/20261215090609_snapshot_origin_machine_type.sql
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-28
+pkgs/CubeLog/interface_linux.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-44
+Cubelet/pkg/container/netfile/netfile.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 70-72,260-263
+tests/e2e/global_egress/README.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-51
+CubeAPI/src/logging/mod.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 79-83,88
+CubeMaster/pkg/templatecenter/template_commit_span_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 108-110
+Cubelet/services/snapshot/service.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 111-112
+cubecow/examples/go-test/main.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 491
+OpsAgent/tasks/globalegress/handler.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-98
+Cubestor/src/backend/overlay/shared.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 134-136,644-671
+  s_3d2358fb823482::t_f06207a3af4134 672
+CubeMaster/pkg/localcache/snapshot_storage_state_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 78-107
+Cubelet/services/cubebox/volume_hotplug.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 100,102-111
+CubeNet/src/icmp.h
+  s_3d2358fb823482::t_7dd9bba40b8b74 41,45
+Cubelet/services/cubebox/resume_identity_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-36
+CubeShim/docs/shimapi/rollback-snapshot.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 7-17,20,50-55,69,72,75,78,196,200-206,216-221,238,286-290
+Cubestor/src/frontend/ublk/mod.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-299
+pkgs/globalegress/policy_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-157
+CubeTemplateCenter/go.mod
+  s_3d2358fb823482::t_7dd9bba40b8b74 128,195-196
+Cubelet/pkg/store/cubebox/memory_lineage.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 8,16-17,31-33,44,83-99,138-179,200-201,233-234,236-243,287
+CubeMaster/pkg/service/sandbox/sandbox_info.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 69,74,76-77,83-84,87,119-120,122,133,136,141,147,159,168-171,173,185,187-189,194,196,206-224,226,229-231,233-234,237,239,246
+docs/zh/guide/sandbox-to-sandbox.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 152,175-177
+CubeShim/protoc/protos/shim_ext.proto
+  s_3d2358fb823482::t_7dd9bba40b8b74 44-53
+pkgs/CubeLog/common.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 127
+tests/e2e/sdk_compat/cases/network/test_policy_update.py
+  s_3d2358fb823482::t_7dd9bba40b8b74 234,236-237,249-250
+tests/e2e/sdk_compat/framework/volume.py
+  s_3d2358fb823482::t_7dd9bba40b8b74 7,38-39,294-386
+Cubelet/plugins/workflow/engine.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 28,141-145,418-419,548-549,564-572,594,700,708-710,757,761,769-770,787-791,834,863-866,883-886,888-889,901,905
+CubeOps/internal/nodemanagement/handler/agent_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 38,44-45,89-95,136-147
+  s_3d2358fb823482::t_0d32cd42581fa1 148
+Cubelet/pkg/rollback/coordinator_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-872
+CubeEgress/tests/metrics_test.lua
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-36
+CubeMaster/pkg/templatecenter/webhook_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 125,171,186,197,200
+Cubelet/pkg/container/netfile/netfile_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 367,378-389,393-394,398-399,402,428,467-470,473-490
+CubeOps/internal/warehouse/importer.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 20,371,373-374
+Cubestor/src/check.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 31-36,49,51-52,504-505,688-718,721,725-734,747-752,756-795,808-817,835,907-922,932-934,997,1045-1082,1112,1125-1126,1132-1134,1138-1147,1149-1150,1153-1157,1162,1189-1190,1482-2172
+examples/volume/cos/binary/README.zh.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 84
+Cubelet/services/cubebox/snapshot_catalog_rpc.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 21-22,29
+.github/workflows/release-docker-images.yml
+  s_3d2358fb823482::t_7dd9bba40b8b74 23
+scripts/check_ai_attribution.py
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-232
+CubeMaster/pkg/service/httpservice/cube/sandboxutil.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 22-27
+CubeAPI/src/middleware/auth.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 97,108,132,156,175
+cubecow/src/engine/mod.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 20
+docs/guide/troubleshooting/component-log-locations.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 162
+Cubelet/storage/cubecow_snapshot_artifacts.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 66
+deploy/kubernetes/images/scripts/component-entrypoint.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 1067,1079,1112,1114-1118,1131,1147
+Cubelet/storage/snapshot_catalog.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 27,73,75-76,117,335,481,502,512
+deploy/one-click/scripts/common/cubestor_env.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 171,175-179,182
+docs/guide/network-policy.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 57-65,74-76,118-124,144,158,216-221,259,309,325,338,340,365-371,373,376,385,391,396,398,402-404,430,464,470,526,566,575-577,595,673,789-790,793-796,820,829-830,841,850-1011
+examples/volume/cos/rpc/README.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 71
+hypervisor/virtio-devices/src/fs.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 22-23,28,31-32,40,126,130,137-161,269-287,295,306-307,320-321,336-358,360-478,480-494,496-503,505-510,512-518,520-550,552-634,636-666,668-676,678-684,686-749,751-752,761,766,768-769,776-782,828,1075,1158-1160,1176,1298-1303,1315-1321,1323,1335-1345,1350,1352,1358-1376,1386,1388,1424-1432,1438-1439,1444,1559,1564,1596-1688,1715-1806
+.github/workflows/release-kernel.yml
+  s_3d2358fb823482::t_7dd9bba40b8b74 26
+Cubelet/plugins/cbri/cubeboxcbri/virtiofs_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 101-110,116-148
+  s_3d2358fb823482::t_f11d7b62d53cc5 149-150
+OpsAgent/go.mod
+  s_3d2358fb823482::t_7dd9bba40b8b74 8,15,19-20
+CubeMaster/pkg/service/httpservice/cube/routes.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 24-25,126-127
+OpsAgent/Dockerfile
+  s_3d2358fb823482::t_7dd9bba40b8b74 19
+CubeMaster/pkg/templatecenter/node_cleanup.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-564
+pkgs/CubeLog/interface_other.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-12
+web/src/locales/zh/snapshotDetail.json
+  s_3d2358fb823482::t_7dd9bba40b8b74 27
+docs/zh/guide/tutorials/template-from-image.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 66-81,175
+CubeOps/cmd/cubeopscli/commands/node/node_http_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 357-435
+Cubestor/tests/integration.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 34-35,1032-1963,1996-2006,2008,2012-2030,2043-2044,2047,2065-2073,2085-2491,2535,2556,2559-2563,2574-2580,2733,2752-2810,2917-2937,2985-2986,3065,3920-3923,5174,6069-8285,8289-8313,8322,8324-8327,8329,8334,8336,8340,8342-8364,8366-8367,8370,8372-8401,8403-8404,8407-8412,8414-8431,8433-8434,8437,8439-8442,8444-8450,8453-8454,8458,8460-8469,8471-8473,8478-8480,8484-8503,8505,8509-8510,8513-8514,8518-8519,8525,8528-8535,8537,8539,8542,8544,8546-8561,8564,8573,8577-8578,8580,8585-8587,8591-8617,8620,8623-8624,8626,8630-8639,8641-8653,8655-8690,8692-8706,8708-8720,8722-8747,8750-8751,8758-8761,8764,8766,8771,8773,8776,8778-8853,8855-8874,8883,8885,8887,8894-8899,8902-8991,8995-8998,9001-9002,9015-9076,9078,9080,9085,9090,9097,9102-9105,9107-9119,9121,9123-9127,9129-9137,9139-9140,9142,9144-9145,9147-9156,9158-9171,9173,9176-9177,9181-9182,9184-9207,9218-9219,9222,9227-9230,9232-9255,9259-9264,9268,9272,9278-9292,9296-9307,9309,9314-9315,9317,9319-9341,9343-9454,9456-9461,9463-9471,9474-9475,9477,9479-9482,9484-9505,9507,9509,9512-9513,9515,9517,9519,9521,9524-9526,9528,9531-9543,9547-9556,9558-9563,9565-9566,9570-9571,9581-9606,9608,9618,9625,9629,9631-9784,9786,9788-9791,9793-9805,9808-9809,9813,9816-9820,9824,9827-9831,9835,9837-9856,9858-9863,9867-9890,9894-9895,9899-9901,9905,9911,9915,9917-9924,9927,9936,9940-9941,9943,9948-9950,9954-10021,10023,10029,10031-10033,10035,10040-10045,10048,10050-10056,10059,10065,10070,10073-10080,10083-10113,10121,10123,10125-10127,10130-10138,10147,10149,10151,10157,10159,10161,10168,10170,10174-10176,10178-10179,10181-10182
+docs/guide/quickstart.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 152
+deploy/one-click/observability/prometheus/install.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 11-14,62-67,69-71,74-83,99,140-141,268,297,344,366-381,383,391-438,442,450-452,454-462,465-466,469,480-482,492-494,509
+Cubelet/storage/template_cleanup.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 94-96
+deploy/kubernetes/chart/templates/validate.yaml
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-4,13-43,742-744,747,764,964-976
+CubeMaster/pkg/templatecenter/template_commit.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 19,24,59-65,67,69,71-72,212-217,297,311,313,320-335,343,347,364,378,400,402,411,413,419-423,444-445,451-458,467,473-474,476-477,482,484-507,509-510,514-516,522-523,525,529-530,533-539,549,551,567,588,684-953
+Cubestor/docs/en/design/reclaim-and-fallback.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 7-8,17,21,29-49,65-66
+  s_3d2358fb823482::t_1b42032965bb03 67
+Cubelet/services/images/service.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 32,215-219,221,358-377
+CubeShim/shim/src/telemetry.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 7,16-22,26-31,116-172,176,179,398-490,538-583
+  s_3d2358fb823482::t_58f11ed4a6b030 584
+Cubelet/services/cubebox/jfs_template_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 26
+CubeMaster/pkg/service/httpservice/cube/sandbox_delete.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 8,15,34-52,54-55,64
+Cubestor/README_zh.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 8,27,47
+Cubestor/tests/backend_conformance.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 30,32,45,268-293
+  s_3d2358fb823482::t_00fe87ec1e26fb 294
+CubeShim/shim/src/service/task_srv.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 864-869,1087-1110,1129-1149
+Cubelet/Dockerfile
+  s_3d2358fb823482::t_7dd9bba40b8b74 33-34,169
+CubeTemplateCenter/pkg/api/internal.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 286,301
+Cubestor/docs/zh/design/observability.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 9,13,19,25,27-30
+deploy/one-click/observability/grafana/install.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 15-16,32,166-198,309,316-325,337-365,371-374,502,510,563-564,587-591,622,657-659,692-705,711,742,748,782,784-793,795,812-814,820-821
+deploy/one-click/tests/test_bump_image.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 167-169,171-173
+deploy/one-click/tests/test_install_mode.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 221-224,226,228,233,604-613,678
+CubeProxy/lua/metrics.lua
+  s_3d2358fb823482::t_7dd9bba40b8b74 223-236,264-276
+  s_3d2358fb823482::t_effe9e85b08806 277
+tests/e2e/sdk_compat/cases/lifecycle/test_snapshot_delete_reference.py
+  s_3d2358fb823482::t_7dd9bba40b8b74 187-254
+tests/e2e/sdk_compat/cases/templates/test_host_aliases.py
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-261
+Cubelet/storage/hybrid_device_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 19,21-33,36-40,42,44,46-47,277,280-282,284-297,299,328-329,335-336,340,377-384,386-389,392-401,403-406,408-423,425-429,442-444,452-469,528-1448,1450-1478,1481,1483,1485-1501,1503-1512,1514-1595,1597-1599,1601-1603
+CubeMaster/pkg/service/sandbox/trace.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-202
+Cubestor/docs/zh/operations/cubestorcli.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 11,30-59,73,77-78,80,86-101,107-109,113-123,128,130,135-136,158,176-177,184-194,197-199,201-207,213-214,234-236,283-293,299-301,303,305,311,317,325
+sdk/python/tests/test_sandbox.py
+  s_3d2358fb823482::t_7dd9bba40b8b74 3470,3474,3491,3495
+Cubelet/storage/snapshot_layout_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-114
+tests/unittest/select-components_test.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 96,133-136,141-143
+  s_3d2358fb823482::t_af243e11d09197 144
+cubecow/include/cubecow.h
+  s_3d2358fb823482::t_7dd9bba40b8b74 23,26-28,172
+deploy/kubernetes/chart/scripts/test-node-pod-network-guard.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 170,257,262
+docs/zh/guide/component-multiversion.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 91
+deploy/kubernetes/operator/controller_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 5,7-9,26-36,38
+Cubelet/network/runtime/global_egress_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-135
+CubeMaster/pkg/scheduler/pinned_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 129-133
+cubecow/src/config/mod.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 215
+Cubelet/network/runtime/types.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 17-18,45
+Cubestor/docs/zh/operations/cubestord.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 3,20-22,28-30,46,48-49,62-66,70-71,89,101,105
+CubeMaster/pkg/templatecenter/artifact_cleanup.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 47-50,52
+CubeOps/internal/nodemanagement/service/deletion.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 8,11-12,14,28,31-104,108-109,139-142,144,146-152,154,157-159,163,183-202,204,210-248,253-254,257-258
+pkgs/cubedb/migrate/migrations/mysql/20261215090609_snapshot_origin_machine_type.sql
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-28
+docs/zh/guide/volume.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 240-260
+Cubelet/network/plugin_tap_create_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 14-15,26,669-689,691-703,705-708,710,712-745
+hypervisor/vmm/src/config.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 2336-2338,2340-2342,2344-2348,2350-2367,2833-2835,2837,2841-2842,2844-2860,2862-2869,2873-2915
+  s_3d2358fb823482::t_d034fc6588802b 2916
+Cubestor/tests/README_zh.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 61-106,152-153
+deploy/kubernetes/chart/values.schema.json
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-64
+Cubelet/plugins/cube/internals/cubes/local_init_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-78
+CubeMaster/pkg/templatecenter/storage_backend.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 27,82
+Cubelet/storage/cow/store.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 9-10,12-14,24,49-50,52
+deploy/one-click/README_zh.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 27,64,66,171,191,203,215-217,220-221,230,279,281,313-316,318,320-325,327,335-375,689
+deploy/release-assets.yaml
+  s_3d2358fb823482::t_7dd9bba40b8b74 20-22
+CubeMaster/pkg/templatecenter/image_job_runner.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 87-92,160-163,171,190,195-198,202,246
+Cubestor/src/ratelimit.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 35,62-83,241-244,277-314,780-836
+docs/guide/kubernetes/architecture.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 179,497
+CubeMaster/pkg/service/sandbox/types/types.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 80,593-596,618-619,782,841,983
+pkgs/cubedb/migrate/migrations/postgres/20261215040914_pause_snapshot_origin_machine_type.sql
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-28
+sdk/node/src/sandbox.ts
+  s_3d2358fb823482::t_7dd9bba40b8b74 391
+deploy/kubernetes/chart/scripts/test-cubestor-guard.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 354-367,371-373,375-396,398-466
+Cubelet/pkg/cubecow/doc.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 19-20
+CubeOps/internal/nodemanagement/service/global_egress_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-216
+CubeMaster/pkg/service/httpservice/cube/sandbox_delete_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-179
+CubeMaster/pkg/templatecenter/delete_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 544,547-554
+deploy/one-click/scripts/systemd/cubestor-mount.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 50-52,55,307-312,317,371-408,442-452,455-472,475,563-564,570
+docs/zh/dev/sandbox-otel-recommendation.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 157
+docs/zh/guide/kubernetes/upgrade.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 331-332,334-336
+CubeEgress/lua/metrics.lua
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-89
+CubeMaster/pkg/pausesnap/delete_paused.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 235-236,240-242
+  s_3d2358fb823482::t_a42df8a26b308c 243
+cubecow/src/ffi.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 530
+CubeShim/shim/src/common/utils.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 464
+deploy/kubernetes/chart/files/cube-observability/grafana/dashboards/cubesandbox-sandbox.json
+  s_3d2358fb823482::t_7dd9bba40b8b74 112,115,134,137,156,159,178,184,191-192,198,208-209,216-217,223-225,231-233,241,264-265,270-271,281-282,289-290,298,321-322,327-328,330,338-339,345-347,353-355,361-363,369-371,377-379,387,410-411,417,427-436,444,467-468,474,476,484-485
+cubecow/examples/go-test/cubecow/cubecow.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 244,250
+Cubelet/services/cubebox/destroy.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 66-69,105-107,129-131,134-140,188-196,293-295,603-608
+docs/guide/node-operations.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 10,12,33,102-103,309,312,317-323,333-335,338,340-344,355,359,362-363,365
+docs/zh/changelog/v0.9.0.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 12
+CubeMaster/pkg/templatecenter/snapshot_view.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 34
+web/src/locales/en/templates.json
+  s_3d2358fb823482::t_7dd9bba40b8b74 102,106
+CubeMaster/pkg/templatecenter/artifact_placement.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 103-109,115-139,173,178,183,251-267
+cubecow/examples/cubecow_api_smoke/README.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 3-5,7,16,32
+CubeMaster/pkg/templatecenter/restore_compat.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 60-65,67-70,112-113,116-117,178-190,439-440,485,497,517-520
+CubeAPI/src/config/mod.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 7-8,15-22,127-129,206,210-211,220-221
+Cubelet/services/cubebox/remote_uuids.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 16-20,26
+Cubestor/docs/en/design/architecture.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 5,11,18,40,59,76,122,124
+Cubestor/docs/en/design/storage-plugin.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 88-90
+docs/guide/self-build-deploy.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 368-371,376
+  s_3d2358fb823482::t_c66babbae87c47 377
+tests/e2e/sdk_compat/framework/network_probe.py
+  s_3d2358fb823482::t_7dd9bba40b8b74 8,10-13,15-16,19,45-90
+deploy/kubernetes/chart/values.yaml
+  s_3d2358fb823482::t_7dd9bba40b8b74 882-891,1128,1130-1133,1350,1373-1374,1377-1378,1380-1382,1386-1387,1493,1582,1682-1683,1730-1733,1735-1736,1753-1754,1836-1843
+cubecow/examples/cubecow_api_smoke/Cargo.toml
+  s_3d2358fb823482::t_7dd9bba40b8b74 15
+Cubelet/storage/jfs_remote_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 354,363-389
+CubeMaster/pkg/templatecenter/restore_compat_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 13,15-17,19,533,563,593,619,744-915
+CubeMaster/cmd/cubemastercli/commands/cubebox/template.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 922,939,1773-1844,1850,1859,1888-1892
+Cubelet/storage/cow/backend_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 7-10,24-25,63-72,74
+  s_3d2358fb823482::t_cab7cb6f7117b8 73,75
+CubeMaster/pkg/localcache/snapshot_storage_state.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 31-32,34-38,62-85
+  s_3d2358fb823482::t_28317d6ff726a3 86-87
+Cubelet/Dockerfile.dockerignore
+  s_3d2358fb823482::t_7dd9bba40b8b74 13-14,23-24
+CubeNet/src/mvmtap.bpf.c
+  s_3d2358fb823482::t_7dd9bba40b8b74 98-101,411,426,450-454,459,469-470,488-489,552,567,583-587,592,602-603,621-622,751,772,790-798,822-825,873,875,908,1178-1184,1196-1197,1199,1203-1209,1270-1275,1278-1283,1290-1292,1389,1391-1392
+CubeOps/internal/nodemanagement/service/snapshot.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 146-149,288
+Cubestor/docs/zh/operations/configuration.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 16-17,23-24,51-62,80-84,104-107,114-127,145,161
+CubeAPI/src/models/mod.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 542,948,1026,1082,1108,1132,1151,1166,2284-2292,2369-2373,2400
+cubecow/Cargo.toml
+  s_3d2358fb823482::t_7dd9bba40b8b74 18-20,91-92,96,98-100
+Cubestor/src/backend/local/mod.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 27,29-32,91-106,155-175,179-180,270-274,317-327,333-353,364,404-405,418-422,436-440,451
+CubeTemplateCenter/pkg/build/executor.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 13,216,231,236,240,249-253,255,257
+deploy/pvm/build-pvm-host-kernel-pkg.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 6,40
+deploy/kubernetes/operator/wait_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 207
+CubeMaster/cmd/cubemaster/app/main.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 181-183
+docs/zh/dev/templatecenter-design.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 11,171-174,185
+web/src/api/generated/schema.ts
+  s_3d2358fb823482::t_7dd9bba40b8b74 217,226,233,242,554-566,625-629,633-635,662,671-675,695,720-729,934-937,950,953-954,956,963-967,1026,1028-1032,1047-1051,1057-1062,1227,1264,1301-1304,1319,1322-1323,1328,1335-1339,1352-1354,1482-1483,1495,1499-1500,1905-1915,2009,2027,2045,2376-2384,2587,2599,2603,2610,2619,2628,2648,2660,2664,2671,2680,2689-2697,2720,3432,3450,3468,3703-3711,3741,3751,3753-3754,3758,3798,3808-3812,3814-3815,3819-3830,3850-3858,3868-3876
+Cubelet/network/plugin_policy.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 135-136,152-153,155,182
+CubeMaster/pkg/service/httpservice/cube/snapshot_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 23,26,31-32,807,817,833,849,879,914,962,1225,1489,1639-1686
+  s_3d2358fb823482::t_dd6d3b7265c099 1687
+Cubelet/storage/restart_ext4_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 405
+pkgs/telemetry/telemetry.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-381
+.github/workflows/kubernetes-chart-check.yml
+  s_3d2358fb823482::t_7dd9bba40b8b74 83,86,93,100,109,121,127,133,162
+CubeMaster/pkg/templatecenter/artifact_lifecycle.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 142-145,186,204-211,214-216,255-263,310-316,334-409
+  s_3d2358fb823482::t_930814343c67b0 410-411
+CubeMaster/pkg/service/sandbox/rootfs_resize.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 336
+examples/network-policy/network_no_internet.py
+  s_3d2358fb823482::t_7dd9bba40b8b74 5,9,12-14,31,35,38
+Cubelet/services/cubebox/pause_cow_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 460-461,555-558,570-572,607
+deploy/one-click/down.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 45-46
+Cubelet/services/cubebox/pause_package.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 18,22,136-137,146,369-382
+  s_3d2358fb823482::t_1aa06961c1728b 383
+Cubestor/src/bin/cubestorcli.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 38-39,45-52,57,118,134,144,151,164,174,193-208,255-258,518-544,555-559,631-638,643,645,647-649,651,898-933,938-940,1150,1164,1171-1173,1222,1350-1356,1364-1366,1475-1489,1515,1631,1633-1647,1654-1676,1680,1710-1723,1727-1734,1760-1764,1791,1813,2241,2255,2294-2296,2327-2328,2345-2347,2458,2483,2538,2543-2544,2547,2576-2583,2595-2596,2605,2614,2623,2626,2631,2636,2649-2656,2665-2666,2688-2692,2699,2719-2720,2738,2742-2743,2772-2773,2785-2786,2818-2826,2866-2870,2892,2895,2918-2919,2932-2946,2962,2967-2968,3483-3487,3490-3505,3507,3509,3511-3518,3521-3523,3525-3539,3541,3544-3550,3562-3569,3578-3580,3585-3593,3597-3640,3642-3661,3668-3699,3701,3703-3819,3823-4114,4158-4192,4195,4232,4247,4251,4648-4654,4747-4917,5407,5603,5680-5693,5704,5707,5717,5757-5760,5762,5785,5787,5792,5814-5818,5852-5858,5860,5864,5867,5870-5873,5875,6429,7186-7198,7217-7282,7300-7308,7310-7316,7325-7327,7365,7485-7487,7505-7508,7527-7533,7537-7542,7551-7552,7554-7555,7560-7569,7579,7584-7591,7594,7597-7599,7607-7635,7640-7644,7652-7657,7661-7668,7673-7681,7688-7702,7745-7759,7765-7774,7806,7815-7816,8268-8598,8600-8609,8613-8672,8674-8694,8697-8706,8708,8711-8741,8743-8750,8752-8792,8795-8823,8825-8847,8850-8852,8855-8883,8886-8906,8908,8938,8940-8941,8946-8947,8992-9001,9096-9098,9878-9886,9899-9901,9976-9979,10002,10007,10009,10014,10016,10051-10053,10062,10086-10091,10119-10120,10169-10174,10198,10205-10206,10210-10211,10225-10227,10234-10235,10240-10241,10249-10250,10259-10260,10262-10265,10322-10354,10358-10372,10405-10406,10458-10465,10473-10475,10479-10480,10483,10560,10562,10564-10565,10586,10597,10608,10615,10638,10640-10642,10654-10655,10663-10664,10683-10692,10749-10752,11213,11221,11227-11228,11246-11247,11251-11252,11277,11285,11324-11381,11396,11437-11438,11442-11443,11755-11773,11832-11835,11838-11839
+CubeMaster/pkg/templatecenter/distribution.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 107-129,131,138-143,149,154,156,160,163,165,167,259-261,280-291,300-318,386-387,389,430-434,436,439-444,454,456
+CubeAPI/src/telemetry.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 20-24,29-30,118-143,154,164-173,570-692
+pkgs/cubedb/migrate/migrations/postgres/20261212150000_create_global_egress_policy.sql
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-31
+CubeMaster/pkg/service/httpservice/common/gin_response.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 37
+CubeMaster/pkg/templatecenter/cubestor_shared_image_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-497
+web/src/locales/zh-TW/templates.json
+  s_3d2358fb823482::t_7dd9bba40b8b74 102,106
+CubeMaster/pkg/selector/filter/helpers_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-36
+CubeMaster/pkg/service/httpservice/cube/template_from_image_remote.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 57-60,63,68,70-71,75,80,89-93,96,99,153,155,161-164,166
+Cubestor/src/backend/overlay/reclaim.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 37-38,706-712,736,741-746,875,877,1685-1823
+  s_3d2358fb823482::t_8b376bcac6c73a 1824-1825
+Cubestor/config/cubestord.conf.example
+  s_3d2358fb823482::t_7dd9bba40b8b74 9-12,33-38,63-94
+deploy/one-click/tests/test_env_merge.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 411,416-418,420,424,428,436,439,442-444,446,449,454,456,780
+CubeOps/internal/cubemaster/client_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 84-85,102-104
+pkgs/proto/services/cubebox/v1/cubebox.proto
+  s_3d2358fb823482::t_7dd9bba40b8b74 617,842-844,901,937-939,952,993-995,1025,1078,1103,1181,1215
+CubeTemplateCenter/pkg/tcconfig/config_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 74
+CubeOps/internal/nodemanagement/service/global_egress_dns_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-52
+pkgs/CubeLog/interface_linux_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-104
+CubeOps/internal/store/warehouse.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 448-449
+Cubestor/src/backend/overlay/format.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 28,56-59,62,87-98,102-106,153-155,178-179,182-294,359-365,413-416,426-429,515-518,534-538,1076-1118,1253-1254,1272-1273,1320-1329,1341-1342,1344,1347,1378-1385,1418,1429-1436,1551,1575-1585,1627,1690,1860-1863,1871-1874,1896-1907,1954,1961,1971-1977,2333-2349,2535-2618,2680-2684,2691,2705-2712,2721,2727,2743
+CubeObservability/grafana/test_dashboards.py
+  s_3d2358fb823482::t_7dd9bba40b8b74 7,27-50,52-54,57-61,65-66,80,83-84,86,114,121-124,126-140,143,145-146,149-161,163,168
+docs/zh/guide/security-proxy.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 4-18,25,197-198,265,400-401
+CubeTemplateCenter/pkg/image/layerstream.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-903
+docs/zh/guide/cross-node-snapshot/requirements.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 205-226
+OpsAgent/internal/config/config.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 25,27-29,76-80,96-98
+Cubestor/docs/zh/design/overlay-backend.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 97,101-121,134-136,140
+OpsAgent/README.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 11-12,15-16,44
+CubeMaster/pkg/service/httpservice/cube/template_from_image.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 106-107,144-148,159
+tests/e2e/sdk_compat/README.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 118-133,512-514
+CubeShim/shim/src/sandbox/device.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 95-199
+Cubelet/pkg/telemetry/telemetry_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 289-325
+Cubelet/services/cubebox/snapshot_runtime_binding.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 10,14,17-33
+  s_3d2358fb823482::t_18ce985e7b828d 34
+Cubelet/storage/local.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 75,174,176-177,185,195,198-199,246,250-252,388,912,1059,1337-1338,1396-1397,1443-1444,1453,1467,1477,1507,2157-2159
+CubeMaster/pkg/templatecenter/snapshot_ops_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 16,21,79-143,688,701,720,733-734,834,845,1464
+Cubelet/network/runtime/controller_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 870,921-929,931,933-939,941-965,969-981,983-986,988-991,993-995,997-999
+CubeOps/internal/cubemaster/client.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 15,115-119,130,519-580
+docs/guide/cli-tools.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 12,16,87-91,97,101
+docs/zh/guide/service-management.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 100,511
+Cubestor/src/frontend/nbd/protocol.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 831-844,894-897,902,905-908,918
+  s_3d2358fb823482::t_07d4b4b5329b3e 830
+Cubelet/network/runtime/policy_builder_port_rules_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 26-31
+Cubestor/src/frontend/ublk/uapi.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-336
+deploy/kubernetes/chart/scripts/test-observability-guards.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 18-26,28-38,41-47,64-82,84-85,104-105,127,130,143-145,148,155,167,169,173-176,189-190,197,222-226,228-231,245,254,259,261,265,267,273,275
+docs/guide/tracing.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 50-61,67,80
+docs/zh/guide/cross-node-snapshot/cubestor.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 21,148-149,260,266,272,355,357-358,364,366,385,419
+CubeObservability/grafana/dashboards/cubesandbox-components.json
+  s_3d2358fb823482::t_7dd9bba40b8b74 56-63,90,93,112,115,138,141,160,166,173,180,190,232-233,239,249-250,258,281-282,288,298,307,330-331,337,347,356,379-380,386,396,428-429,435,445,454,476-489,492-541,547,557-615,646-696,702,709-710,716,718,726-751,759,782-783,789,799-800,808,831-832,838,848-849,857,880-881,887,897-898,905-906,914-1795
+hypervisor/virtio-devices/src/seccomp_filters.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 354
+pkgs/globalegress/go.mod
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-3
+sdk/go/template.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 68-73,98-103,263-264
+  s_3d2358fb823482::t_908ce3103cc83e 265
+Cubelet/storage/hybrid_image_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-321
+CubeNet/cubevs/go.mod
+  s_3d2358fb823482::t_7dd9bba40b8b74 9,13
+  s_3d2358fb823482::t_8e93a8441e8860 14
+deploy/kubernetes/chart/files/cube-observability/grafana/dashboards/cubesandbox-node.json
+  s_3d2358fb823482::t_7dd9bba40b8b74 112,115,130,136,143-144,150,152-153,161-162,170,193-194,200,210-211,218-227,258-259,265,275-276,284,307-308,314,316,324-325,356-371,377,387-388,395-396,401-407,410-412,443-444,449-450,460-461,468-469,475-477,485,508-509,515,517,525-526,533-534,541-542,550,573-574,580,582,590-591,598-599,604-610,613-623,631,654-656,659-661,671-675,680,697
+docs/guide/service-management.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 100,551
+Cubestor/docs/zh/design/volume-format.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 18-19,136-141,180-187,196-200,202,248,250
+pkgs/CubeLog/logger_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 119-154
+Cubelet/services/cubebox/guest_metrics_epoch_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 5,15-17,90,96-97,122,127,137,141,145-151,155,158-208
+CubeOps/internal/config/config_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 504-545
+docs/changelog/v0.9.0.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 12
+pkgs/telemetry/telemetry_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-160
+Cubelet/services/cubebox/probe.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 88,91
+CubeNet/src/map.h
+  s_3d2358fb823482::t_7dd9bba40b8b74 144-169
+CubeOps/internal/metrics/metrics.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-108
+deploy/kubernetes/images/scripts/node-prep-lib.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 432
+CubeMaster/pkg/templatecenter/request_validation_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 9,12-13,80-152,155
+  s_3d2358fb823482::t_d983d9331a3e51 153-154,156
+Cubelet/storage/hybrid_store.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 46,60-61,69,74-75,80-81,93,99,106-110,202-204,257-258,268,286,348-386,411-420,448,523-526,531,561,578,629,683,705-710,714-715,731-732,788,795,798,803-813,821-822,825-832,834-839,841-842,858-859,863,868-869,875,878,972-973,976-984,994-1001,1009,1017,1026-1051,1204-1209,1212-1213,1350-1354,1364-1365,1367-1371,1373,1484-1485
+OpsAgent/config/config.example.yaml
+  s_3d2358fb823482::t_7dd9bba40b8b74 7
+CONTRIBUTING.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 135-156
+Cubelet/services/cubebox/rollback.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 14,21,23,52,61-67,83,86,99,102-104,119,121,140,201,206-208,221,236-238,240-242,250,286,310,314-319,321,324,327,332-389,504-507,512,521-534,585-586,594
+CubeTemplateCenter/pkg/cube_egress_ca/cube_egress_ca.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 140-145
+CubeOps/internal/store/node_inventory_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 116,189
+CubeTemplateCenter/pkg/build/metrics.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-27
+pkgs/cubedb/migrate/migrate_postgres_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 73-74,166,180,187-190
+  s_3d2358fb823482::t_466580b79b83ac 191
+CubeAPI/src/main.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 11,259-273,282-284
+  s_3d2358fb823482::t_507786556feb95 285
+CubeMaster/cmd/cubemastercli/commands/cubebox/template_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 636-731
+CubeMaster/pkg/service/httpservice/cube/template_commit.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 63
+CubeMaster/pkg/templatecenter/snapshot_tombstone.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 167-168
+CubeShim/shim/src/container/container_mgr.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 19
+sdk/python/cubesandbox/_template.py
+  s_3d2358fb823482::t_7dd9bba40b8b74 244,292-295,301,368-369
+docs/zh/guide/troubleshooting/component-log-locations.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 162
+CubeMaster/docker/Dockerfile
+  s_3d2358fb823482::t_7dd9bba40b8b74 29,41
+Cubelet/plugins/cbri/cubeboxcbri/cubebox.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 28,151-152,154-171,173,183-185,233-236,353-356,395-398,472-480,494-495,588-623,709
+CubeNet/cubevs/reaper.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 196-197
+deploy/one-click/install.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 47-183,216,219-222,472-478,1184-1186,1351,1431,1787-1789,1810,2168-2169,2174,2207,2209-2211,2289,2292-2300,2302,2317-2324,2468-2482,2513-2515,2556,2672,2684,2693-2697,2706-2707,2715-2733,2783
+tests/e2e/sdk_compat/cases/lifecycle/test_filesystem_only_snapshot.py
+  s_3d2358fb823482::t_7dd9bba40b8b74 36,512-718
+  s_3d2358fb823482::t_a447412855f49f 719-720
+Cubelet/services/cubebox/delete_resume.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 13,28
+Cubestor/examples/bench_cache_policy.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-300
+OpsAgent/Dockerfile.dockerignore
+  s_3d2358fb823482::t_7dd9bba40b8b74 13-14
+Cubestor/docs/en/design/observability.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 7,11,17,23-26
+Cubestor/docs/zh/design/local-backend.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 10,19-21
+CubeMaster/pkg/service/httpservice/cube/template.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 105-110,266-287,289,297
+deploy/one-click/scripts/systemd/minio-postcheck.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 21
+CubeMaster/pkg/templatecenter/template_request.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 28-35,104-108,194,241-253
+  s_3d2358fb823482::t_fb142ff6fe917f 254
+Cubestor/src/frontend/ublk/tests.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-784
+deploy/one-click/tests/test_package_layout.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 5-8,29-30,128,169-171,176,180-181,183,316-318,323-324
+CubeShim/shim/src/container/mod.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 14,978-989,1065-1069,1442-1463
+  s_3d2358fb823482::t_c5d8fdd4c3e30d 1464
+CubeOps/internal/nodemanagement/service/service.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 41-43,164,185-187,224-226,249,273,283-288,291-310,316,337,341,356,830,832,847,850,864
+CubeTemplateCenter/pkg/image/native.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 147-235,298,314-323,370-371,404,419,429-439,451,456
+hypervisor/virtio-devices/src/console.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 115-122,132,142,150-161,174-176,182-213,368-370,500-501,504-540,542,544,561-583,935-1180
+CubeMaster/pkg/templatecenter/snapshot_reconciler.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 326-333,339,354-355,357-366,386-388,401-402,449-455,596-633,635-639,641-647,654
+docs/zh/guide/kubernetes/architecture.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 169,481
+hypervisor/net_util/src/tap.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 52-60,137-177,183-192,195,211,214,216-221,233-237,993-1046
+CubeOps/internal/handler/cluster_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 102-104,120-125
+sdk/node/src/template.ts
+  s_3d2358fb823482::t_7dd9bba40b8b74 181-182,186,275,278
+Cubestor/docs/en/operations/cubestorcli.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 11,30-59,73,77-78,80,86-101,107-109,113-123,128,130,135-136,158,176-177,184-194,197-199,201-207,213-214,234-236,283-293,299-301,303,305,311,317,325
+deploy/one-click/lib/common.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 451,464-465,471-472,483,512,590,708-737,1339-1340,1344-1366,2172-2174,2478-2481,2794-2795
+CubeMaster/pkg/service/sandbox/sandbox_resume_replay_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 51,99,110,228,289,372,422,450,487
+CubeTemplateCenter/pkg/build/metrics_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-81
+CubeAPI/src/metrics.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-394
+Cubelet/storage/template_cleanup_cow_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-37
+Cubelet/pkg/cubelet/cubelet_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 447-472
+Cubelet/plugins/cbri/cubeboxcbri/virtiofs.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 38-41,80-81,85-93,165,171,178,180-182,186-195,206
+CubeMaster/tools/schedsim/sim/metrics.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 62-63,77
+CubeMaster/pkg/templatecenter/replica_backfill_reconciler.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 49,58-59,102-107
+CubeMaster/pkg/templatecenter/snapshot_metrics.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 74-79
+Cubelet/network/runtime/cubevs_adapter_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 41-42,245-250
+  s_3d2358fb823482::t_a6ed90c5647e1a 251-252
+Cubelet/pkg/config/global_egress.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-66
+Cubelet/pkg/container/virtiofs/virtiofs.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 50-55,67
+Cubelet/services/server/config/config_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 9,301-319
+  s_3d2358fb823482::t_0964a7e90d5262 320-321
+CubeAPI/src/handlers/templates.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 156
+Cubelet/services/server/server_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 8,48-75
+  s_3d2358fb823482::t_6caffe3a2af6c6 76
+CubeMaster/pkg/restoreplace/placement_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 53,56,69-70,72-73,75-76,78-79,104,129,157,187,193,202,213,258,278,301,320,352,381,390,404,456,481,489,510,540,564,596,618,630
+CubeMaster/pkg/templatecenter/template_image.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 244-246,273,292-297,367-375,392-402
+Cubestor/src/frontend/nvme/exec.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 24-25,31,55,144,147-159,391-401,425-428,437,454,505-516,745-829
+  s_3d2358fb823482::t_a58b6498e33111 830
+Cubelet/services/cubebox/guest_metrics_epoch.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 66,78-81,83,95,111,113-114,116
+Cubestor/src/core/frontend.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 34-46
+deploy/one-click/build-release-bundle.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 303,773,796,823,893,945,997,1001
+docs/guide/cross-node-snapshot/cubestor.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 21,147-148,259,265,271,339,341-342,348,350,369,402
+tests/e2e/sdk_compat/docs/test-coverage.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 133-135
+Cubelet/storage/cow/backend.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 28-30,35-37,43-44,49
+CubeMaster/pkg/templatecenter/remote_build_resume.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 328-332,334
+CubeOps/internal/nodemanagement/handler/common.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 37,50-52,80,83,89-90,156-165,266-278
+CubeMaster/pkg/templatecenter/storage_backend_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 43,47-48,59-63,69,72-73,94,97-98,103,115,117,132,136-137
+CubeNet/src/udp.h
+  s_3d2358fb823482::t_7dd9bba40b8b74 25,29
+CubeOps/internal/nodemanagement/model/node.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 100-104,121-134,173-200,278-328
+CubeOps/internal/nodemanagement/nodemanagement.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 45-47
+Cubelet/services/cubebox/storage_metrics.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 111,118-129
+  s_3d2358fb823482::t_c90e2e58bc964d 130-131
+Cubestor/docs/en/protocol/ublk.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-91
+deploy/kubernetes/operator/retire_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-306
+Cubelet/network/runtime/global_egress.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-78
+Cubelet/storage/hybrid_publish.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 36-48,64-68,87-92,98-103,115,193-212,214-216,218-220,222-223,251-317,326,423-432,435,442-443
+CubeMaster/pkg/templatecenter/cache.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 26-32,56-59,131-132,134,231-250,258
+CubeNet/cubevs/cubevs.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 270-281
+docs/zh/guide/offline-deploy.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 63
+hypervisor/net_util/src/open_tap.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 61-66,87,91,97-102,104-108,167-256
+Cubestor/src/io_util.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 18-19,22,25-26,29-205,341-448,627-697,700-707,709,716,727,738-742,1002-1149,1152-1156,1198-1440
+tests/e2e/sdk_compat/cases/volume/test_snapshot_volume_mounts.py
+  s_3d2358fb823482::t_7dd9bba40b8b74 31,132-138
+deploy/one-click/online-install.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 198-200
+web/src/locales/en/snapshotDetail.json
+  s_3d2358fb823482::t_7dd9bba40b8b74 27
+CubeMaster/pkg/service/httpservice/cube/routes_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 61,124,154-167
+  s_3d2358fb823482::t_21884f28c3e968 168
+deploy/one-click/scripts/systemd/s3_bucket.py
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-253
+CubeMaster/pkg/templatecenter/fingerprint_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 66-69,201
+Cubelet/network/runtime/state_store.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 35-36,55,75,102-104
+Cubelet/network/runtime/controller.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 22,98-99,176-178,187-189,193-195,562-564,629,704
+CubeMaster/pkg/templatecenter/snapshot_runtime_ref.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 11,57-60,185-192,237-244,284,286,353-354,403,514-527,550,599-620,625-639,663-668,687-689
+deploy/kubernetes/chart/files/cube-observability/grafana/dashboards/cubesandbox-components.json
+  s_3d2358fb823482::t_7dd9bba40b8b74 56-63,90,93,112,115,138,141,160,166,173,180,190,232-233,239,249-250,258,281-282,288,298,307,330-331,337,347,356,379-380,386,396,428-429,435,445,454,476-489,492-541,547,557-615,646-696,702,709-710,716,718,726-751,759,782-783,789,799-800,808,831-832,838,848-849,857,880-881,887,897-898,905-906,914-1795
+hypervisor/vmm/src/lib.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 810,1210-1212
+Cubelet/services/cubebox/cube_container_create.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 342-343,400-401,740-749,1594,1597,1602,1664,1684,1687,1732,1734,1737,2082-2083
+  s_3d2358fb823482::t_7f317db7cc08b3 2084-2085
+pkgs/globalegress/policy.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-377
+web/src/pages/SnapshotDetail.tsx
+  s_3d2358fb823482::t_7dd9bba40b8b74 17-23,503
+Cubelet/pkg/container/virtiofs/virtiofs_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 56-57
+CubeMaster/pkg/pausesnap/store.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 101,200,230-250,320-322,352,560
+docs/zh/guide/high-availability/data-plane.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 278
+deploy/one-click/observability/common.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-78
+CubeOps/internal/nodemanagement/handler/internal.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 40,264-277
+  s_3d2358fb823482::t_6d6fd014a8f202 278-279
+docs/zh/guide/lifecycle.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 149-150
+deploy/kubernetes/chart/scripts/test-console-logs.sh
+  s_3d2358fb823482::t_2ed17deb761052 121-124,131-132,139-140
+Cubelet/pkg/controller/runtemplate/template_manager_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 306,315,319,328-329,339
+deploy/one-click/webui/Dockerfile.package
+  s_3d2358fb823482::t_7dd9bba40b8b74 19-22
+tests/e2e/sdk_compat/cases/host-mount/test_snapshot_clone_rollback.py
+  s_3d2358fb823482::t_7dd9bba40b8b74 36,183,185-189,191-194,206,208-211,405,407-411,413-417,419-423,425-426,533,535-538,546,548-551
+examples/network-policy/network_denylist.py
+  s_3d2358fb823482::t_7dd9bba40b8b74 5,8-9,12-14,41,47,51
+deploy/kubernetes/images/build-cube-images.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 56,63,471,506,523-542
+pkgs/snapshotmode/capture.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 74-75
+tests/e2e/global_egress/pytest.ini
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-7
+Cubelet/pkg/utils/process_reap_linux.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-41
+deploy/kubernetes/chart/templates/proxy.yaml
+  s_3d2358fb823482::t_7dd9bba40b8b74 247
+CubeMaster/pkg/templatecenter/trace.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-401
+Cubelet/pkg/cubelet/node_status.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 139-142,526,544,548-559
+  s_3d2358fb823482::t_ea8203dd96a4e3 560
+CubeOps/go.mod
+  s_3d2358fb823482::t_7dd9bba40b8b74 15,20-21,24-25,39,91,99-101,122,137-138
+deploy/one-click/CubeTemplateCenter/Dockerfile
+  s_3d2358fb823482::t_7dd9bba40b8b74 12,14,16-19,29,39-43
+CubeTemplateCenter/pkg/build/reporter.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 92,94-97,101,107,120,122-126,132,135
+deploy/one-click/tests/test_toggle_inputs.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 9,53-54,60-61,78,86-87,90-91,106-107,113-114,119-129,135,141,146-147,161,164,169-170,184,189,192,196-197,209,214-215,229,235,240,452-458,460-471,473-482,609
+CubeMaster/pkg/selector/filter/cpufilter_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-91
+Cubelet/pkg/config/global_egress_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-60
+CubeTemplateCenter/pkg/image/image_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 14,967,1022,1082,1140,1165-1353,1355
+  s_3d2358fb823482::t_8bbcbdf3e68ada 1354,1356
+hypervisor/vmm/src/seccomp_filters.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 965-1148
+CubeMaster/pkg/templatecenter/snapshot_reconciler_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 36-37,239,301,306,326,728
+CubeOps/internal/translator/translator_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 157,159-160
+Cubelet/storage/pause_spec.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 19
+Cubelet/storage/plugin.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 41-42,123-193,197-198,204-211,415-417,424-429,478
+deploy/kubernetes/chart/templates/_helpers.tpl
+  s_3d2358fb823482::t_7dd9bba40b8b74 1457-1461,1503,1756-1767,1770,1772,1774-1775,1806,1808,1811-1812,1859-1874,1889,1911-1914,1936
+Makefile
+  s_3d2358fb823482::t_7dd9bba40b8b74 182,212-214,216,223,342,475-480,543-546,552-556,577,698-699
+CubeTemplateCenter/pkg/api/internal_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 160-161
+CubeOps/internal/metrics/metrics_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-58
+CubeMaster/pkg/localcache/node_removed_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-204
+tests/e2e/webhook/README.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 161,173-175
+Cubestor/docs/en/operations/upgrade.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 3,15,19,23,38-48
+  s_3d2358fb823482::t_450ab6b4c013b4 49
+Cubelet/network/runtime/policy_builder.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 122-125,127-129,137,151-155
+deploy/kubernetes/chart/templates/_node-pod.tpl
+  s_3d2358fb823482::t_7dd9bba40b8b74 110
+CubeMaster/pkg/service/sandbox/evacuate_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 53
+docs/zh/guide/kubernetes/install.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 170-179,428
+CubeMaster/pkg/templatecenter/delete.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 750-753
+docs/zh/guide/quickstart.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 152
+examples/volume/cos/README.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 119
+CubeOps/cmd/cubeopscli/commands/cluster/install_dns.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-123
+Cubelet/pkg/controller/runtemplate/template_manager.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 104-105,319,342,369-370
+CubeOps/cmd/cubeopscli/commands/cluster/global_egress_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-474
+Cubelet/storage/hybrid_device.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 7,15,18-34,36-40,42-43,47-56,58,66-75,77,81-89,91-94,96-99,101-104,107-112,114-120,122,125-129,132-135,138-142,144,147-153,155-156,158,161-167,169-170,172-173,175,178-190,192-197,199-200,202-208,210,213-224,226,228-245,248-267,271-273,276-277,279-281,284-286,288-298,301-316,320-346,349-350,352-372,376-378,385,387-388,399,402-406,427-429
+tests/unittest/select-components.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 40,53,66,196-199,208-214
+CubeNet/src/cubevs.h
+  s_3d2358fb823482::t_7dd9bba40b8b74 36,429-430
+docs/guide/component-multiversion.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 91
+Cubestor/docs/en/design/ratelimit.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 18
+CubeMaster/pkg/nodemeta/hostfacts_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 12,44,47-48,51-52,54-55,58-83,85-86,88-161
+Cubestor/docs/en/design/local-backend.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 8,17-19
+deploy/kubernetes/images/scripts/test-source-modules.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-34
+deploy/one-click/scripts/cube-diag/check-procs.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 247-252
+deploy/kubernetes/operator/restart_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 41,70,362
+CubeMaster/docker/Dockerfile.cubemastercli.dockerignore
+  s_3d2358fb823482::t_7dd9bba40b8b74 13-14,25-26
+Cubestor/docs/en/design/control-plane.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 27,40-42,54-58,60,62,68,73-74,82,97-98,115
+deploy/one-click/scripts/one-click/up-cube-proxy.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 58-59,78,244-261
+CubeMaster/pkg/service/httpservice/cube/template_job_callback.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 68-69,171-172
+Cubestor/src/config.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 29-30,36-39,55,57-60,84-90,95,120-128,136-138,185,194,213-217,235-238,475-484,561-570,600-622,704-724,761-765,776,797-833,913-921,937-940,960,980-984,989-991,1012-1013,1116-1139,1288-1308,1337-1340,1345-1346,1361-1363,1377-1378,1391-1392,1394-1395,1402-1404,1413-1414,1424-1426,1710-1784,1896,2030-2278
+pkgs/proto/services/errorcode/v1/errorcode.proto
+  s_3d2358fb823482::t_7dd9bba40b8b74 62
+sdk/node/test/template.test.ts
+  s_3d2358fb823482::t_7dd9bba40b8b74 147,159-163,190-195
+Cubelet/pkg/rollback/bolt_store.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-101
+docs/guide/tutorials/template-from-sandbox.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 21-30
+CubeOps/internal/nodemanagement/handler/internal_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 9,26-34,51,54-57,281-346
+CubeAPI/src/services/templates.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 12,20-21,629,641,654,659-687,920,927,1033-1087,1413,1415,1426,1453-1454
+CubeMaster/pkg/base/db/models/snapshot.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 29,38-43,67-70
+CubeOps/internal/nodemanagement/service/deletion_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 12,23-35,38,41-66,69,72-78,84-88,91,94-99,101-109,163-167,173-175,181-185,194-195,208-263,272-275,281-285,488,490,492-504,511,516-518,521,524,531,541-724
+CubeAPI/src/handlers/snapshots.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 61,159
+examples/volume/cos/README.zh.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 117
+hypervisor/virtiofsd/src/server.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 1312
+README.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 130
+Cubestor/src/plugins/shared_plugin.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 72-73
+CubeOps/README.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 18,31-33,140,147-157,257-261
+Cubestor/src/frontend/ublk/server.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-1663
+Cubestor/src/backend/overlay/store.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 25,34-39,41-43,48,50-53,60-67,572-575,578,627-657,706-777,782-786,823-842,868-875,879-881,904-916,967-981,985-1212,1530,1541,1543-1546,1642-1644,1657-1659,1708,1801-1895,1899-1903,1913,1917,1923,1930-1935,1945,1954,2057,2065-2082,2084,2086-2090,2093,2251-2273,2282-2285,2287-2290,2300-2310,2313,2320-2325,2328-2332,2334-2336,2342-2343,2347,2349,2351,2377,2401,2403,2408,2418-2429,2433,2516-2525,2527-2528,2531,2533,2535,2550-2554,2563,2565-2573,2588,2607,2610-2614,2618,2620-2625,2653-2655,2666-2671,2673,2679,2697-2705,2707,2721-2737,2747,2824-2832,2844-2851,2879,2885-2887,2890-2892,2911,2913-2918,2920-2922,3404-3405,3440-3442,3459-3460,3510,3670-3703,3726-3727,3734,3737,3740-3743,3747,3749-3750,3755,3758,3762-3763,3766-3767,3772,3774-3775,3778-3779,3782-3783,3785-3790,3795,3797,3800,3802,3804-3805,3807,3850-3856,3926-3928,3977-4050,4108-4110,4269-4273,4275-4284,4288-4296,4298,4303-4309,4311,4343-4350,4368-4370,4373,4497-4506,4523-4532,4537-4543,4545,4577-4584,4602-4604,4607,4745,4755-4761,4763,4765-4785,4789-4830,4853-4869,4901-4982,5000-5015,5024-5029,5165,5169,5175-5176,5178-5180,5202-5220,5225,5257-5258,5352-5454,5478-5480,5499-5501,5519,5560,5598,5609-5610,5675,5690-5691,5693-5695,5713-5715,5726-5746,5748,5775-5776,5802,5822-5830,5913-5916,5924-5926,5944,5952,5960,5962-5964,5996,6001,6010,6018,6020-6023,6025-6069,6071-6087,6089-6112,6117-6249,6328-6329,6333,6352-6358,6449,7885-7953,7959-7960,7968,8118,8120-8121,8134-10274
+CubeOps/internal/nodemanagement/store/models.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 167-183
+tests/e2e/sdk_compat/cases/templates/test_dynamic_resize.py
+  s_3d2358fb823482::t_7dd9bba40b8b74 43,987
+Cubelet/services/cubebox/update.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 40,43,86-89,92-93
+tests/unittest/unit-test-matrix_test.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 33-34,41,43,58,62-63,80-81
+  s_3d2358fb823482::t_dbe7ec7577c231 82
+Cubestor/src/frontend/ublk/ctrl.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 1-193
+CubeShim/shim/src/sandbox/sb.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 18,39,88-99,103,176,243,882-885,901-909,911,1181-1355,1392-1396,1845-1846,1960-1986,2416-2419,2461-2462,2733-2734,2737-2738,2744,2748,2753,2756,2758,2761-2772,2775-2778,2784,2805,2809,2813-2816,2822,2825-2832,2835-2839,2841-2846,2848,2866,2868-2879,3024-3029,3264-3340,3802-3851,3899-4123
+deploy/kubernetes/images/scripts/test-pvm-host-bootstrap.sh
+  s_3d2358fb823482::t_7dd9bba40b8b74 11,16
+CubeShim/shim/src/guest_trace.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 16,23-24,83-140,154,157-165,172-174,176-177,179-185,187-190,192-195,197-210,216,265-304
+  s_3d2358fb823482::t_0ff764f4183771 305
+CubeMaster/pkg/pausesnap/store_test.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 7,12-14,17-57,103
+AGENTS.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 31-34
+CubeShim/shim/src/service/shim_ext.rs
+  s_3d2358fb823482::t_7dd9bba40b8b74 128,133-138
+Cubelet/storage/cow_store_ops.go
+  s_3d2358fb823482::t_7dd9bba40b8b74 48,75-76,120,123-125,161-163,631-633
+Cubestor/docs/en/design/data-plane.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 3,16,103,107,109,111-113,115-124,126,128-138,140,142,144
+docs/guide/observability.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 3,35,51,107,116-117,120,266,270-273,283,292-293,295,303,358,402-403,406,468-471,473,476,544-546,569,594
+  s_3d2358fb823482::t_ccbb464248b3a1 52,54,284-285,304
+docs/zh/guide/observability.md
+  s_3d2358fb823482::t_7dd9bba40b8b74 3,35,51,107,116-117,120,266,270-273,283,292-293,295,303,358,402-403,406,467-470,472,475,543-545,568,593
+  s_3d2358fb823482::t_5101b00739bcf9 52,54,284-285,304
+CubeOps/go.sum
+  s_3d2358fb823482::t_2da09460f6049f 12-13,121-122,154-155,174-181,247-248,253-254
+CubeShim/Cargo.lock
+  s_3d2358fb823482::t_a6671b31780c5e 524
+Cubelet/api/shimext/v1/shim_ext.pb.go
+  s_3d2358fb823482::t_b93ae3b59c633d 43-53,123-157,208,216-222
+Cubestor/Cargo.lock
+  s_3d2358fb823482::t_a90b6ce06d50fb 141,433-443
+OpsAgent/go.sum
+  s_3d2358fb823482::t_79554d46c99d4c 18-19
+pkgs/CubeLog/go.sum
+  s_3d2358fb823482::t_21a33aefd3975e 32-33
+pkgs/proto/services/cubebox/v1/cubebox.pb.go
+  s_3d2358fb823482::t_e5b4ffd8214de0 3060,4413-4415,4755,4845-4847,5005,5121-5123,5326,5639,5793,6157,6491
+pkgs/proto/services/errorcode/v1/errorcode.pb.go
+  s_3d2358fb823482::t_1280afe31e7911 80,152,219,324,374-375
+pkgs/proto/services/snapshot/v1/snapshot.pb.go
+  s_3d2358fb823482::t_a98027d704f519 32,110,198
+pkgs/proto/services/snapshot/v1/snapshot_grpc.pb.go
+  s_3d2358fb823482::t_a14fbe9653696c 36-39,79-82
+pkgs/telemetry/go.sum
+  s_3d2358fb823482::t_42892720dfd44b 1-59
+tests/unittest/run.sh
+  s_3d2358fb823482::t_8b58262acc83b2 124,156-158
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "81fca2580bc6ecc14b603a2556f920457345dabf",
+  "prompts": {},
+  "sessions": {
+    "s_3d2358fb823482": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a281be-573a-7310-80ea-8b9aa29641b6",
+        "model": "deepseek-flash"
+      },
+      "human_author": "wangshuai <ws13021151806@163.com>"
+    }
+  }
+}
